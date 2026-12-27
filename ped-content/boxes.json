@@ -515,7 +515,18 @@
   "_aS": 0.5,
   "_line": "• Early breast feeding and body to body contact are important"
  },
- "1j011f0": null,
+ "1j011f0": {
+  "l": 2,
+  "p": 26,
+  "x": 6.42,
+  "y": 47.7,
+  "w": 84.82,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 26,
+  "_aS": 0.38,
+  "_line": "• Intravascular administration of 5-10% dextrose solution is"
+ },
  "1dqt0mh": {
   "l": 1,
   "p": 48,
@@ -648,7 +659,14 @@
   "_aS": 0,
   "_line": "Continue ventilation —>"
  },
- "19r24i8": null,
+ "19r24i8": {
+  "l": 1,
+  "p": 29,
+  "x": 8,
+  "y": 81,
+  "w": 58,
+  "h": 7
+ },
  "1g8tf5w": {
   "l": 1,
   "p": 27,
@@ -741,7 +759,14 @@
   "_aS": 0,
   "_line": "- Dry thoroughty, remove wet linen. Evaluate - nose. Respiration"
  },
- "7xm79x": null,
+ "7xm79x": {
+  "l": 1,
+  "p": 8,
+  "x": 6,
+  "y": 18,
+  "w": 80,
+  "h": 10
+ },
  "1kxig63": {
   "l": 1,
   "p": 9,
@@ -766,7 +791,14 @@
   "_aS": 0.56,
   "_line": "extrauterine life and need for resuscitation by Apgar scoring,"
  },
- "v5a16n": null,
+ "v5a16n": {
+  "l": 1,
+  "p": 24,
+  "x": 6.42,
+  "y": 68.08,
+  "w": 42.24,
+  "h": 21.28
+ },
  "43t19m": {
   "l": 1,
   "p": 56,
@@ -779,7 +811,18 @@
   "_aS": 0.4,
   "_line": "a- Maternal age:< 16 years and > 40 years. b. Poverty and malnutrition ."
  },
- "76eej7": null,
+ "76eej7": {
+  "l": 2,
+  "p": 4,
+  "x": 6.42,
+  "y": 39.88,
+  "w": 38.61,
+  "h": 8.61,
+  "_src": "ar",
+  "_page": 4,
+  "_aS": 0.25,
+  "_line": "4. Infant of diabetic mother"
+ },
  "1ppvv8g": {
   "l": 2,
   "p": 38,
@@ -792,8 +835,30 @@
   "_aS": 1,
   "_line": "Blood sugar monitoring for infant of diabetic mother"
  },
- "185fz2v": null,
- "f8tx28": null,
+ "185fz2v": {
+  "l": 2,
+  "p": 39,
+  "x": 14,
+  "y": 84.28,
+  "w": 60.7,
+  "h": 6.34,
+  "_src": "ar",
+  "_page": 39,
+  "_aS": 0.25,
+  "_line": "Maternal hyperglycemia Fetal hyperglycemia Fetal"
+ },
+ "f8tx28": {
+  "l": 2,
+  "p": 2,
+  "x": 6.42,
+  "y": 85.1,
+  "w": 67.24,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 2,
+  "_aS": 0.25,
+  "_line": "complications, diagnosis and treatment of IDM."
+ },
  "8i8hng": {
   "l": 2,
   "p": 37,
@@ -854,9 +919,42 @@
   "_aS": 0,
   "_line": "Post-term infant"
  },
- "1fqyfqo": null,
- "18w3ry7": null,
- "6n56nv": null,
+ "1fqyfqo": {
+  "l": 2,
+  "p": 59,
+  "x": 13.64,
+  "y": 69.9,
+  "w": 64.09,
+  "h": 5.8,
+  "_src": "ar",
+  "_page": 59,
+  "_aS": 0.25,
+  "_line": "2. Impaired maternal placental perfusion (preeclampsia severe"
+ },
+ "18w3ry7": {
+  "l": 2,
+  "p": 19,
+  "x": 18.59,
+  "y": 9.23,
+  "w": 50.75,
+  "h": 5.27,
+  "_src": "ar",
+  "_page": 19,
+  "_aS": 0.25,
+  "_line": "b. Necrotizing enterocolitis with intestinal"
+ },
+ "6n56nv": {
+  "l": 2,
+  "p": 8,
+  "x": 6.42,
+  "y": 51.38,
+  "w": 83.95,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 8,
+  "_aS": 0.25,
+  "_line": "• In a preterm infant born before 34 weeks, the eyes remain"
+ },
  "zvd6au": {
   "l": 2,
   "p": 49,
@@ -905,7 +1003,14 @@
   "_aS": 1,
   "_line": "outline treatment plan for neonatal anemia ."
  },
- "1ttrs7e": null,
+ "1ttrs7e": {
+  "l": 1,
+  "p": 52,
+  "x": 8,
+  "y": 75,
+  "w": 52,
+  "h": 6
+ },
  "7z8z7w": {
   "l": 2,
   "p": 25,
@@ -1278,7 +1383,18 @@
   "_aS": 1,
   "_line": "• The function of digestion matures early. Sugar is well tolerated"
  },
- "1sikqp7": null,
+ "1sikqp7": {
+  "l": 2,
+  "p": 14,
+  "x": 6.42,
+  "y": 25.32,
+  "w": 75.41,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 14,
+  "_aS": 0.25,
+  "_line": "Heat production is low and heat loss is high, because:"
+ },
  "1f6vm25": {
   "l": 1,
   "p": 30,
@@ -1328,7 +1444,18 @@
   "_aS": 1,
   "_line": "• Reaction with the extrauterine social environment: to"
  },
- "1kxobco": null,
+ "1kxobco": {
+  "l": 2,
+  "p": 16,
+  "x": 6.42,
+  "y": 25.84,
+  "w": 81.37,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 16,
+  "_aS": 0.33,
+  "_line": "• The mechanism of suckling and swallowing is not well"
+ },
  "v2tnl1": {
   "l": 1,
   "p": 7,
@@ -1377,10 +1504,50 @@
   "_aS": 0.67,
   "_line": "If not associated with placental insufficiency, the post-term is similar"
  },
- "rlhq3h": null,
- "j5ivmn": null,
- "jkpj1e": null,
- "195qysn": null,
+ "rlhq3h": {
+  "l": 2,
+  "p": 4,
+  "x": 6.42,
+  "y": 39.88,
+  "w": 38.61,
+  "h": 8.61,
+  "_src": "ar",
+  "_page": 4,
+  "_aS": 0.25,
+  "_line": "4. Infant of diabetic mother"
+ },
+ "j5ivmn": {
+  "l": 2,
+  "p": 15,
+  "x": 6,
+  "y": 4,
+  "w": 88,
+  "h": 8,
+  "_src": "eye",
+  "_page": 15
+ },
+ "jkpj1e": {
+  "l": 4,
+  "p": 4,
+  "x": 5.53,
+  "y": 87.52,
+  "w": 73.06,
+  "h": 7.53,
+  "_src": "ar",
+  "_page": 4,
+  "_aS": 0.43,
+  "_line": "5. Neonatal Anemia, 6. Neonatal polycythemia"
+ },
+ "195qysn": {
+  "l": 2,
+  "p": 6,
+  "x": 6,
+  "y": 9,
+  "w": 88,
+  "h": 22,
+  "_src": "eye",
+  "_page": 6
+ },
  "zyro4s": {
   "l": 4,
   "p": 7,
@@ -1429,7 +1596,18 @@
   "_aS": 1,
   "_line": "2. There is little insulation by subcutaneous fat. Brown fat"
  },
- "7qjdte": null,
+ "7qjdte": {
+  "l": 1,
+  "p": 5,
+  "x": 8.3,
+  "y": 67.09,
+  "w": 79.84,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 5,
+  "_aS": 0.25,
+  "_line": "overhydration, hypo/hyper electrolytemia or retention of"
+ },
  "11bbgut": {
   "l": 2,
   "p": 19,
@@ -1466,8 +1644,30 @@
   "_aS": 0.67,
   "_line": "If not associated with placental insufficiency, the post-term is similar"
  },
- "1w0olg6": null,
- "af5gga": null,
+ "1w0olg6": {
+  "l": 1,
+  "p": 17,
+  "x": 10.09,
+  "y": 36.46,
+  "w": 73.02,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 17,
+  "_aS": 0.25,
+  "_line": "(temperature, pulse rate, respiratory rate and blood"
+ },
+ "af5gga": {
+  "l": 3,
+  "p": 13,
+  "x": 16.19,
+  "y": 1.77,
+  "w": 40.03,
+  "h": 11.13,
+  "_src": "ar",
+  "_page": 13,
+  "_aS": 0.25,
+  "_line": "1. Production: Rate overproduction of bilirubin"
+ },
  "14os3jh": {
   "l": 3,
   "p": 44,
@@ -1516,7 +1716,18 @@
   "_aS": 0.75,
   "_line": ". unconjugated bilirubin e.g. Rh incompatibility"
  },
- "mab5mm": null,
+ "mab5mm": {
+  "l": 3,
+  "p": 21,
+  "x": 6.42,
+  "y": 34.11,
+  "w": 57.84,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 21,
+  "_aS": 0.25,
+  "_line": "1. Blood grouping ( baby, mother, father)"
+ },
  "1svyhp8": {
   "l": 3,
   "p": 13,
@@ -1661,8 +1872,30 @@
   "_aS": 0.5,
   "_line": "enterohepatic circulation and"
  },
- "ei7qyu": null,
- "66qc4s": null,
+ "ei7qyu": {
+  "l": 1,
+  "p": 5,
+  "x": 8.3,
+  "y": 67.09,
+  "w": 79.84,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 5,
+  "_aS": 0.25,
+  "_line": "overhydration, hypo/hyper electrolytemia or retention of"
+ },
+ "66qc4s": {
+  "l": 1,
+  "p": 57,
+  "x": 6.42,
+  "y": 37.96,
+  "w": 36.64,
+  "h": 8.11,
+  "_src": "ar",
+  "_page": 57,
+  "_aS": 0.25,
+  "_line": "e- Severe neonatal jaundice."
+ },
  "1b192cs": {
   "l": 3,
   "p": 20,
@@ -1712,7 +1945,18 @@
   "_aS": 0,
   "_line": "Q It may be associated with hepatomegaly, splenomegaly, pale stools and dark uri"
  },
- "1n2t7pq": null,
+ "1n2t7pq": {
+  "l": 1,
+  "p": 27,
+  "x": 8.3,
+  "y": 74.67,
+  "w": 39.24,
+  "h": 8.11,
+  "_src": "ar",
+  "_page": 27,
+  "_aS": 0.25,
+  "_line": "preterm and term infants void"
+ },
  "1dk19wm": {
   "l": 3,
   "p": 44,
@@ -1821,8 +2065,29 @@
   "_aS": 0,
   "_line": "delivery."
  },
- "pwo9td": null,
- "i11onb": null,
+ "pwo9td": {
+  "l": 1,
+  "p": 5,
+  "x": 8.3,
+  "y": 67.09,
+  "w": 79.84,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 5,
+  "_aS": 0.25,
+  "_line": "overhydration, hypo/hyper electrolytemia or retention of"
+ },
+ "i11onb": {
+  "l": 2,
+  "p": 51,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 51
+ },
  "15l58tl": {
   "l": 1,
   "p": 30,
@@ -1943,7 +2208,18 @@
   "_aS": 1,
   "_line": "• The respiratory passages are narrow giving greater resistance to air"
  },
- "1b6t0b2": null,
+ "1b6t0b2": {
+  "l": 3,
+  "p": 17,
+  "x": 5.02,
+  "y": 33.5,
+  "w": 87.63,
+  "h": 6.2,
+  "_src": "ar",
+  "_page": 17,
+  "_aS": 0.25,
+  "_line": "Rh isoimmuization: the mother is Rh negative and the fetus is Rh posit"
+ },
  "aux974": {
   "l": 3,
   "p": 14,
@@ -1968,7 +2244,18 @@
   "_aS": 1,
   "_line": "Breast milk jaundice"
  },
- "17jn1jl": null,
+ "17jn1jl": {
+  "l": 1,
+  "p": 8,
+  "x": 6.42,
+  "y": 48.41,
+  "w": 75.29,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 8,
+  "_aS": 0.25,
+  "_line": "• It includes assessment of the state and needs of the"
+ },
  "mmk6dc": {
   "l": 3,
   "p": 9,
@@ -2113,8 +2400,30 @@
   "_aS": 0.75,
   "_line": ". unconjugated bilirubin e.g. Rh incompatibility"
  },
- "34v4cg": null,
- "yg4405": null,
+ "34v4cg": {
+  "l": 2,
+  "p": 45,
+  "x": 15.14,
+  "y": 77.1,
+  "w": 69.34,
+  "h": 5.8,
+  "_src": "ar",
+  "_page": 45,
+  "_aS": 0.25,
+  "_line": "Oral dextrose gel: Use of 40% dextrose gel to treat mild hypoglycemia "
+ },
+ "yg4405": {
+  "l": 1,
+  "p": 2,
+  "x": 6.42,
+  "y": 74.38,
+  "w": 83.1,
+  "h": 8.11,
+  "_src": "ar",
+  "_page": 2,
+  "_aS": 0.38,
+  "_line": "6- Classify newborn according to gestational age and birth weight."
+ },
  "jfhpx0": {
   "l": 3,
   "p": 25,
@@ -2175,7 +2484,17 @@
   "_aS": 0.83,
   "_line": "2. Chronic bilirubin encephalopathy| Kernicterus : post kern icteric cerebral pa"
  },
- "1gj5kpe": null,
+ "1gj5kpe": {
+  "l": 3,
+  "p": 17,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 17
+ },
  "493ofa": {
   "l": 4,
   "p": 25,
@@ -2200,9 +2519,42 @@
   "_aS": 0,
   "_line": "3. Neonatal Pneumonia"
  },
- "1m733qu": null,
- "w4p2nj": null,
- "1iscvmz": null,
+ "1m733qu": {
+  "l": 1,
+  "p": 18,
+  "x": 6.42,
+  "y": 40.33,
+  "w": 82.5,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 18,
+  "_aS": 0.25,
+  "_line": "o Peripheral cyanosis may be seen in normal newborns but"
+ },
+ "w4p2nj": {
+  "l": 1,
+  "p": 46,
+  "x": 6.6,
+  "y": 35.72,
+  "w": 14.82,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 46,
+  "_aS": 0.25,
+  "_line": "reassess:"
+ },
+ "1iscvmz": {
+  "l": 1,
+  "p": 49,
+  "x": 19.34,
+  "y": 32.03,
+  "w": 48.05,
+  "h": 5.8,
+  "_src": "ar",
+  "_page": 49,
+  "_aS": 0.25,
+  "_line": "3, Airway obstruction: stenosis or laryngeal spasm or extensive secret"
+ },
  "1p86xrq": {
   "l": 4,
   "p": 14,
@@ -2239,7 +2591,18 @@
   "_aS": 0,
   "_line": "1. Respiratory Distress Syndrome (Hyaline Membrane Disease"
  },
- "sl0pqh": null,
+ "sl0pqh": {
+  "l": 1,
+  "p": 2,
+  "x": 6.42,
+  "y": 74.38,
+  "w": 83.1,
+  "h": 8.11,
+  "_src": "ar",
+  "_page": 2,
+  "_aS": 0.25,
+  "_line": "6- Classify newborn according to gestational age and birth weight."
+ },
  "1gys89l": {
   "l": 4,
   "p": 6,
@@ -2276,7 +2639,18 @@
   "_aS": 0,
   "_line": "1. Respiratory Distress Syndrome (Hyaline Membrane Disease"
  },
- "1achba7": null,
+ "1achba7": {
+  "l": 5,
+  "p": 12,
+  "x": 15.14,
+  "y": 70.43,
+  "w": 72.94,
+  "h": 6.07,
+  "_src": "ar",
+  "_page": 12,
+  "_aS": 0.25,
+  "_line": "| Fulminant course Slowly progressive course"
+ },
  "f7y27o": {
   "l": 4,
   "p": 25,
@@ -2301,7 +2675,18 @@
   "_aS": 0,
   "_line": "Respiratory distress syndrome RDS: the most ‘i common in preterm"
  },
- "15mbt50": null,
+ "15mbt50": {
+  "l": 4,
+  "p": 2,
+  "x": 3.36,
+  "y": 53.84,
+  "w": 75.44,
+  "h": 7.53,
+  "_src": "ar",
+  "_page": 2,
+  "_aS": 0.25,
+  "_line": "list complications and outline treatment plan for RDS ( HMD)"
+ },
  "c2curh": {
   "l": 4,
   "p": 7,
@@ -2434,7 +2819,17 @@
   "_aS": 0,
   "_line": "Central cyanosis"
  },
- "14h4zzd": null,
+ "14h4zzd": {
+  "l": 4,
+  "p": 25,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 25
+ },
  "1ypbx6o": {
   "l": 1,
   "p": 46,
@@ -2507,7 +2902,18 @@
   "_aS": 0,
   "_line": "1. Severe progressive respiratory distress at delivery or within the first few h"
  },
- "1qu30y9": null,
+ "1qu30y9": {
+  "l": 1,
+  "p": 16,
+  "x": 8.48,
+  "y": 32.25,
+  "w": 73.8,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 16,
+  "_aS": 0.25,
+  "_line": "extrauterine life and need for resuscitation by Apgar"
+ },
  "6pblc6": {
   "l": 2,
   "p": 31,
@@ -2701,7 +3107,18 @@
   "_aS": 0.75,
   "_line": "1. High incidence of birth injuries as brachial plexus, phrenic"
  },
- "1ugkzjj": null,
+ "1ugkzjj": {
+  "l": 4,
+  "p": 12,
+  "x": 4.65,
+  "y": 8.57,
+  "w": 85.68,
+  "h": 4.87,
+  "_src": "ar",
+  "_page": 12,
+  "_aS": 0.25,
+  "_line": "Aim: life support till adequate amount of surfactant is formed about 3"
+ },
  "109wm2i": {
   "l": 2,
   "p": 49,
@@ -2762,9 +3179,41 @@
   "_aS": 0,
   "_line": "1. Severe progressive respiratory distress at delivery or within the first few h"
  },
- "1huffb6": null,
- "1f8up0k": null,
- "cje7i0": null,
+ "1huffb6": {
+  "l": 2,
+  "p": 12,
+  "x": 58.4,
+  "y": 68.7,
+  "w": 33.88,
+  "h": 3.53,
+  "_src": "ar",
+  "_page": 12,
+  "_aS": 0.29,
+  "_line": "Needs respiratory support. Apnoea common needs respiratory support"
+ },
+ "1f8up0k": {
+  "l": 1,
+  "p": 46,
+  "x": 6.6,
+  "y": 35.72,
+  "w": 14.82,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 46,
+  "_aS": 0.25,
+  "_line": "reassess:"
+ },
+ "cje7i0": {
+  "l": 4,
+  "p": 12,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 12
+ },
  "1w3vfxz": {
   "l": 4,
   "p": 26,
@@ -2861,7 +3310,17 @@
   "_aS": 0,
   "_line": "Respiratory acidosis also occurs due to alveolar hypoventilation"
  },
- "trez01": null,
+ "trez01": {
+  "l": 4,
+  "p": 12,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 12
+ },
  "1mstxh7": {
   "l": 4,
   "p": 12,
@@ -2910,7 +3369,18 @@
   "_aS": 1,
   "_line": "4. Congenital Rubella."
  },
- "yesoz2": null,
+ "yesoz2": {
+  "l": 5,
+  "p": 11,
+  "x": 2.7,
+  "y": 89.1,
+  "w": 19.34,
+  "h": 5.53,
+  "_src": "ar",
+  "_page": 11,
+  "_aS": 0.25,
+  "_line": "Late onset"
+ },
  "2a5rxa": {
   "l": 5,
   "p": 18,
@@ -2983,7 +3453,17 @@
   "_aS": 0,
   "_line": "Choanal atresia"
  },
- "1hnx9mp": null,
+ "1hnx9mp": {
+  "l": 5,
+  "p": 20,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 20
+ },
  "7ht0t5": {
   "l": 5,
   "p": 17,
@@ -3008,7 +3488,18 @@
   "_aS": 0,
   "_line": "a. Pulmonary hypoplasia"
  },
- "f7gtsi": null,
+ "f7gtsi": {
+  "l": 4,
+  "p": 26,
+  "x": 5.17,
+  "y": 1.37,
+  "w": 89.21,
+  "h": 5.93,
+  "_src": "ar",
+  "_page": 26,
+  "_aS": 0.25,
+  "_line": "- airway diseases as respiratory distress syndrome, transient tachypne"
+ },
  "105vokl": {
   "l": 5,
   "p": 27,
@@ -3057,7 +3548,18 @@
   "_aS": 0,
   "_line": "1. Seizures: Toxoplasmosis, CMV, Herpes simplex."
  },
- "v04mni": null,
+ "v04mni": {
+  "l": 1,
+  "p": 13,
+  "x": 8.3,
+  "y": 52.71,
+  "w": 54.93,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 13,
+  "_aS": 0.25,
+  "_line": "risk for development of brain damage."
+ },
  "w8uo0v": {
   "l": 5,
   "p": 11,
@@ -3082,7 +3584,18 @@
   "_aS": 0,
   "_line": "detection (from urine, saliva, blood or other tissues within 2-3 weeks"
  },
- "6lnp4m": null,
+ "6lnp4m": {
+  "l": 1,
+  "p": 45,
+  "x": 6.42,
+  "y": 23.69,
+  "w": 83.88,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 45,
+  "_aS": 0.38,
+  "_line": "2- Clear the upper airway by suctioning the mouth first, and"
+ },
  "65i273": null,
  "1st8f45": {
   "l": 5,
@@ -3132,7 +3645,17 @@
   "_aS": 1,
   "_line": "Umbilical sepsis (Omphalitis)"
  },
- "17jautb": null,
+ "17jautb": {
+  "l": 5,
+  "p": 16,
+  "x": 0,
+  "y": 0,
+  "w": 100,
+  "h": 100,
+  "full": 1,
+  "_src": "plain",
+  "_page": 16
+ },
  "1ivgdll": {
   "l": 5,
   "p": 19,
@@ -3193,7 +3716,18 @@
   "_aS": 0,
   "_line": "1. Temperature: fever or hypothermia (or temperature"
  },
- "4g2lyt": null,
+ "4g2lyt": {
+  "l": 5,
+  "p": 13,
+  "x": 3.6,
+  "y": 60.57,
+  "w": 36.51,
+  "h": 5.8,
+  "_src": "ar",
+  "_page": 13,
+  "_aS": 0.25,
+  "_line": "1. DIC, purpura and bleeding."
+ },
  "3hwmeh": {
   "l": 5,
   "p": 27,
@@ -3402,7 +3936,18 @@
   "_aS": 1,
   "_line": "• Homeostasis: regulation of body fluids, electrolytes and metabolites is established through r"
  },
- "i65us2": null,
+ "i65us2": {
+  "l": 1,
+  "p": 3,
+  "x": 6.42,
+  "y": 35.1,
+  "w": 43.67,
+  "h": 8.36,
+  "_src": "ar",
+  "_page": 3,
+  "_aS": 0.25,
+  "_line": "Adjusting for extrauterine life:"
+ },
  "1i2imgf": {
   "l": 1,
   "p": 9,
@@ -3415,7 +3960,18 @@
   "_aS": 0,
   "_line": "I-Routine delivery room care"
  },
- "162srjo": null,
+ "162srjo": {
+  "l": 1,
+  "p": 13,
+  "x": 6.42,
+  "y": 60.77,
+  "w": 81.14,
+  "h": 8.86,
+  "_src": "ar",
+  "_page": 13,
+  "_aS": 0.5,
+  "_line": "• The score is repeated at 10 minutes, 20 minutes..etc. if it"
+ },
  "ju4t08": {
   "l": 1,
   "p": 14,
@@ -3464,7 +4020,18 @@
   "_aS": 0,
   "_line": "‘ Virus detection by virus DNA PCR or viral cultures from scrapings of skin"
  },
- "1vv5b5r": null,
+ "1vv5b5r": {
+  "l": 5,
+  "p": 11,
+  "x": 2.7,
+  "y": 89.1,
+  "w": 19.34,
+  "h": 5.53,
+  "_src": "ar",
+  "_page": 11,
+  "_aS": 0.25,
+  "_line": "Late onset"
+ },
  "1lokwv3": {
   "l": 5,
   "p": 27,
@@ -3477,7 +4044,18 @@
   "_aS": 0,
   "_line": "X-ray: multiple air fluid level or double bubble sign in duodenal atresia"
  },
- "w3fon2": null,
+ "w3fon2": {
+  "l": 4,
+  "p": 26,
+  "x": 5.17,
+  "y": 1.37,
+  "w": 89.21,
+  "h": 5.93,
+  "_src": "ar",
+  "_page": 26,
+  "_aS": 0.25,
+  "_line": "- airway diseases as respiratory distress syndrome, transient tachypne"
+ },
  "qxfnja": {
   "l": 5,
   "p": 25,

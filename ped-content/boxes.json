@@ -219,7 +219,18 @@
   "_aS": 1,
   "_line": "The newborn: is the liveborn infant in the first 28 days of life"
  },
- "1msf5n6": null,
+ "1msf5n6": {
+  "l": 1,
+  "p": 47,
+  "x": 6.42,
+  "y": 26.03,
+  "w": 80.36,
+  "h": 8.86,
+  "_src": "loose",
+  "_page": 47,
+  "_aS": 0,
+  "_line": "If HR is less than 100/min even with adequate respiration"
+ },
  "1qgseh6": {
   "l": 1,
   "p": 42,
@@ -317,7 +328,18 @@
   "_aS": 1,
   "_line": "1. Support of thermoregulation: by providing a thermoneutral"
  },
- "1wroe9u": null,
+ "1wroe9u": {
+  "l": 2,
+  "p": 24,
+  "x": 6.42,
+  "y": 56.37,
+  "w": 86.07,
+  "h": 8.86,
+  "_src": "loose",
+  "_page": 24,
+  "_aS": 0,
+  "_line": "32 weeks gestation to provide maximal initial expansion of"
+ },
  "5li7wi": {
   "l": 1,
   "p": 42,
@@ -330,7 +352,18 @@
   "_aS": 0.38,
   "_line": "• Provide warmth, dry the baby, assure open airways then he"
  },
- "qctd2v": null,
+ "qctd2v": {
+  "l": 1,
+  "p": 55,
+  "x": 6.42,
+  "y": 9.78,
+  "w": 31.71,
+  "h": 9.11,
+  "_src": "loose",
+  "_page": 55,
+  "_aS": 0,
+  "_line": "High risk newborns"
+ },
  "1xdi0f5": {
   "l": 2,
   "p": 14,
@@ -540,7 +573,18 @@
   "_line": "Continue ventilation —>"
  },
  "19r24i8": null,
- "1g8tf5w": null,
+ "1g8tf5w": {
+  "l": 1,
+  "p": 27,
+  "x": 8.3,
+  "y": 32.09,
+  "w": 41.28,
+  "h": 8.11,
+  "_src": "loose",
+  "_page": 27,
+  "_aS": 0,
+  "_line": "pass meconium within 48 hours"
+ },
  "7fqjup": {
   "l": 1,
   "p": 20,
@@ -704,7 +748,18 @@
   "_aS": 1,
   "_line": "6.Identify neonatal hypoglycemia, hypocalcemia,"
  },
- "1wrs5mm": null,
+ "1wrs5mm": {
+  "l": 2,
+  "p": 33,
+  "x": 6.42,
+  "y": 4.55,
+  "w": 27.37,
+  "h": 9.11,
+  "_src": "loose",
+  "_page": 33,
+  "_aS": 0,
+  "_line": "Post-term infant"
+ },
  "1fqyfqo": null,
  "18w3ry7": null,
  "6n56nv": null,
@@ -1480,7 +1535,18 @@
  },
  "14c1ck4": null,
  "dsxirs": null,
- "1eyzvvl": null,
+ "1eyzvvl": {
+  "l": 3,
+  "p": 36,
+  "x": 13.55,
+  "y": 4.95,
+  "w": 34.08,
+  "h": 8.86,
+  "_src": "loose",
+  "_page": 36,
+  "_aS": 0,
+  "_line": "Exchange Transfusion"
+ },
  "1fd1vy0": {
   "l": 3,
   "p": 43,
@@ -1824,7 +1890,18 @@
  "w4p2nj": null,
  "1iscvmz": null,
  "1p86xrq": null,
- "1cuyscz": null,
+ "1cuyscz": {
+  "l": 4,
+  "p": 7,
+  "x": 9.29,
+  "y": 0,
+  "w": 67.09,
+  "h": 6.07,
+  "_src": "ocr2",
+  "_page": 7,
+  "_aS": 0,
+  "_line": "1. Respiratory Distress Syndrome (Hyaline Membrane Disease"
+ },
  "1vafbyu": {
   "l": 4,
   "p": 7,
@@ -2289,7 +2366,18 @@
  },
  "t8kccl": null,
  "1ugkzjj": null,
- "109wm2i": null,
+ "109wm2i": {
+  "l": 2,
+  "p": 49,
+  "x": 17.77,
+  "y": 13.63,
+  "w": 39.66,
+  "h": 5.93,
+  "_src": "ocr2",
+  "_page": 49,
+  "_aS": 0,
+  "_line": "= Cool extremities and acrocyanosis"
+ },
  "1fp5pov": {
   "l": 4,
   "p": 14,
@@ -2302,7 +2390,18 @@
   "_aS": 0,
   "_line": "2. Transient Tachypnea of newborn"
  },
- "170gk26": null,
+ "170gk26": {
+  "l": 4,
+  "p": 8,
+  "x": 14.84,
+  "y": 57.77,
+  "w": 69.57,
+  "h": 9.4,
+  "_src": "ocr2",
+  "_page": 8,
+  "_aS": 0,
+  "_line": "Diabetic mother Premature rupture of membranes"
+ },
  "gbiy5p": null,
  "uqfgva": {
   "l": 4,
@@ -2456,7 +2555,18 @@
   "_aS": 0,
   "_line": "Skin infection (mainly staph infection) = Pustules"
  },
- "4yxyna": null,
+ "4yxyna": {
+  "l": 5,
+  "p": 7,
+  "x": 8.17,
+  "y": 66.83,
+  "w": 88.23,
+  "h": 5.67,
+  "_src": "ocr2",
+  "_page": 7,
+  "_aS": 0,
+  "_line": "Congenital CMV cannot be diagnosed if the infant is tested more than 2-3"
+ },
  "88zbo4": null,
  "vwayt4": {
   "l": 5,
@@ -2470,7 +2580,18 @@
   "_aS": 0,
   "_line": "a. Difficult resuscitation; all infants with known diaphragmatic hernia should b"
  },
- "j1l9kh": null,
+ "j1l9kh": {
+  "l": 5,
+  "p": 22,
+  "x": 12.77,
+  "y": 13.68,
+  "w": 21.01,
+  "h": 6.76,
+  "_src": "loose",
+  "_page": 22,
+  "_aS": 0,
+  "_line": "Choanal atresia"
+ },
  "1hnx9mp": null,
  "7ht0t5": {
   "l": 5,
@@ -2822,7 +2943,18 @@
   "_line": "• Homeostasis: regulation of body fluids, electrolytes and metabolites is established through r"
  },
  "i65us2": null,
- "1i2imgf": null,
+ "1i2imgf": {
+  "l": 1,
+  "p": 9,
+  "x": 6.42,
+  "y": 9.78,
+  "w": 45.39,
+  "h": 9.11,
+  "_src": "loose",
+  "_page": 9,
+  "_aS": 0,
+  "_line": "I-Routine delivery room care"
+ },
  "162srjo": null,
  "ju4t08": {
   "l": 1,

@@ -473,11 +473,13 @@ textarea:focus-visible {
 /* where the question comes from, in brackets beside it */
 .hep-src,
 .neo-src {
-    color: #868d99;
-    font-size: 14px;
+    display: inline-block;
+    margin-top: 4px;
+    color: #565c68;
+    font-size: 15px;
     font-weight: 500;
     letter-spacing: 0.01em;
-    white-space: nowrap;
+    line-height: 1.5;
 }
 
 .neo-src {

@@ -1,0 +1,1226 @@
+{
+ "1-53": [
+  {
+   "stem": "How is Small for Gestational Age (SGA) commonly defined on a growth chart for gestational age?",
+   "ans": "Birth weight below the 10th percentile for gestational age",
+   "hash": "16zifz2",
+   "tag": "Lecture 1"
+  }
+ ],
+ "2-59": [
+  {
+   "stem": "Which placental condition is an antepartum risk factor for neonatal complications?",
+   "ans": "Placental abruption",
+   "hash": "1tin3sl",
+   "tag": "Lecture 1"
+  },
+  {
+   "stem": "6. A term infant delivered after a prolonged second stage is blue at birth and starts gasping before any stimulation. His mother received no analgesia in labour. Which stimulus most likely initiated his respiration?",
+   "ans": "Anoxia present during the delivery",
+   "hash": "1bs0btl",
+   "tag": "Retention · lecture 1"
+  }
+ ],
+ "1-48": [
+  {
+   "stem": "During resuscitation of an asphyxiated newborn with positive pressure ventilation and chest compression, the heart rate increases to 80 bpm. The most appropriate next step is:",
+   "ans": "Discontinue chest compression",
+   "hash": "qdaj1y",
+   "tag": "Lecture 1"
+  },
+  {
+   "stem": "A term neonate has had 30 seconds of effective positive pressure ventilation and 60 seconds of coordinated chest compression, and the heart rate is still below 60/min. The next step is:",
+   "ans": "Give epinephrine and continue chest compressions",
+   "hash": "1dqt0mh",
+   "tag": "Lecture 1"
+  },
+  {
+   "stem": "During resuscitation of a term infant the heart rate rises from 50 to 90 after 30 seconds of effective ventilation and compressions. What do you do?",
+   "ans": "Stop chest compressions and continue ventilation",
+   "hash": "1q23i81",
+   "tag": "Clinical case · lecture 1"
+  },
+  {
+   "stem": "What is the correct sequence of the initial steps of newborn care at the warmer?",
+   "ans": "Warm, dry, position the airway, clear secretions if needed, stimulate",
+   "hash": "1qy677x",
+   "tag": "Group discussion · lecture 1"
+  },
+  {
+   "stem": "During delivery of a 42-week baby the amniotic fluid contains thick meconium particles. The most important initial step in resuscitation is: During active labour meconium staining of the amniotic fluid is noticed. The initial steps in management should include:",
+   "ans": "Warm, dry, stimulate, position and suction",
+   "hash": "1p9kpqg",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "2-18": [
+  {
+   "stem": "2. A newborn of a diabetic mother is macrosomic and develops respiratory distress. Which additional complication should be actively considered?",
+   "ans": "Hypertrophic cardiomyopathy",
+   "hash": "76eej7",
+   "tag": "Lecture 2"
+  },
+  {
+   "stem": "49. A preterm infant at 30 weeks has choking spells during feeds and repeated chest infections. Which respiratory complication of prematurity is this?",
+   "ans": "Recurrent pulmonary aspiration",
+   "hash": "t4aq9t",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "2-10": [
+  {
+   "stem": "32. The principal mechanism of hypoglycemia in an infant of a diabetic mother immediately after birth is which of the following?",
+   "ans": "Persistent fetal hyperinsulinism after interruption of maternal glucose supply",
+   "hash": "185fz2v",
+   "tag": "Lecture 2"
+  }
+ ],
+ "11-39": [
+  {
+   "stem": "23. A preterm infant develops abdominal distension, feeding intolerance and bloody stools. Which diagnosis should be strongly suspected?",
+   "ans": "Necrotizing enterocolitis",
+   "hash": "18w3ry7",
+   "tag": "Lecture 2"
+  }
+ ],
+ "4-27": [
+  {
+   "stem": "2. A premature infant develops apnea. Which approach is most appropriate?",
+   "ans": "Consider underlying causes in addition to prematurity",
+   "hash": "60hkkt",
+   "tag": "Lecture 2"
+  }
+ ],
+ "4-11": [
+  {
+   "stem": "30. A 30-week infant develops recurrent episodes of cessation of breathing accompanied by oxygen desaturation and bradycardia. What is the most appropriate term?",
+   "ans": "Neonatal apnea",
+   "hash": "gmcres",
+   "tag": "Lecture 2"
+  },
+  {
+   "stem": "A preterm infant has repeated episodes of breathing cessation with bradycardia and desaturation. Which mechanism explains apnoea of prematurity?",
+   "ans": "Immature respiratory control in the brainstem",
+   "hash": "1huffb6",
+   "tag": "Clinical case · respiratory"
+  }
+ ],
+ "2-44": [
+  {
+   "stem": "A jittery, lethargic preterm infant who is feeding poorly has a blood glucose of 32 mg/dL. By the book's definition, neonatal hypoglycemia is a blood glucose value of:",
+   "ans": "Less than 40 mg/dL",
+   "hash": "d1q0p1",
+   "tag": "Lecture 2"
+  },
+  {
+   "stem": "173. A newborn at 36 hours is jittery, apathetic and has a short apnoea. Which disturbance does this picture suggest?",
+   "ans": "Hypoglycaemia of the newborn",
+   "hash": "1ugkzjj",
+   "tag": "Retention · lecture 2"
+  }
+ ],
+ "1-30": [
+  {
+   "stem": "12. The breast of a mother touches the cheek of her hungry newborn and he turns his head towards it with his mouth open. He then latches on and feeds. Which step of alimentation is the turning?",
+   "ans": "Rooting, by turning the head to the stimulus",
+   "hash": "1f6vm25",
+   "tag": "Retention · lecture 1"
+  },
+  {
+   "stem": "13. Once the nipple is inside the mouth of a newborn, he compresses the area around it and milk is expressed into his mouth. He then swallows the milk. Which step is the compression?",
+   "ans": "Suckling, by compressing the area around the nipple",
+   "hash": "15l58tl",
+   "tag": "Retention · lecture 1"
+  }
+ ],
+ "2-19": [
+  {
+   "stem": "A boy is delivered at 34 weeks after spontaneous labour, weighs 2.1 kg, cannot keep his temperature and feeds poorly. How is he classified and what are his two main problems?",
+   "ans": "Preterm, with hypothermia and poor feeding from immaturity",
+   "hash": "16gj3ii",
+   "tag": "Clinical case · assignment 5"
+  },
+  {
+   "stem": "List the main problems of prematurity by system.",
+   "ans": "Respiratory, thermal, metabolic, gastrointestinal, haematological and neurological",
+   "hash": "11bbgut",
+   "tag": "Group discussion · lecture 2"
+  },
+  {
+   "stem": "Which rapid questions help you assess a preterm infant in the first hours?",
+   "ans": "Respiratory effort, temperature, glucose, feeding tolerance and perfusion",
+   "hash": "1w0olg6",
+   "tag": "Group discussion · lecture 2"
+  }
+ ],
+ "2-45": [
+  {
+   "stem": "A 30-week infant becomes lethargic and jittery at 6 hours. Glucose is 28 mg/dL. What is the diagnosis and the first step?",
+   "ans": "Neonatal hypoglycaemia; feed or give intravenous glucose and recheck",
+   "hash": "nf9v5c",
+   "tag": "Clinical case · assignment 5"
+  }
+ ],
+ "2-46": [
+  {
+   "stem": "A term newborn at 36 hours has a normal glucose but a calcium of 6.5 mg/dL with twitching. What is the diagnosis?",
+   "ans": "Neonatal hypocalcaemia",
+   "hash": "jkpj1e",
+   "tag": "Clinical case · assignment 5"
+  }
+ ],
+ "2-41": [
+  {
+   "stem": "Which metabolic problems are screened for in the first days in a preterm or at-risk newborn?",
+   "ans": "Hypoglycaemia, hypocalcaemia and hypomagnesaemia",
+   "hash": "1ggkoxd",
+   "tag": "Group discussion · lecture 2"
+  }
+ ],
+ "3-13": [
+  {
+   "stem": "1. A 2-day old newborn has jaundice and a localized parietal swelling that does not cross the sutures. The baby is otherwise stable. Which statement is most appropriate?",
+   "ans": "The swelling is likely a cephalohematoma and may contribute to later hyperbilirubinemia",
+   "hash": "af5gga",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "15. A cephalohematoma is most likely to be associated with which complication?",
+   "ans": "Hyperbilirubinemia due to breakdown of the collected blood",
+   "hash": "1svyhp8",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "17. A 12-hour-old infant is markedly jaundiced and pale. Laboratory tests reveal anemia and a rapidly increasing unconjugated bilirubin level. Which combination best explains the presentation?",
+   "ans": "Hemolysis causing excessive bilirubin production",
+   "hash": "28qk43",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "21. A newborn has severe jaundice and poor feeding. The mother reports that the infant was delivered by vacuum extraction and has a large scalp swelling. Which additional problem should be actively considered?",
+   "ans": "Increased bilirubin production from blood collection in the cephalohematoma",
+   "hash": "rd4pu",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "26. A newborn with hemolytic disease develops rapidly rising unconjugated bilirubin. Why is this situation particularly dangerous?",
+   "ans": "Rapid bilirubin production can overwhelm hepatic conjugation and increase neurotoxic unconjugated bilirubin",
+   "hash": "1t6lfjh",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "40. A newborn has jaundice, anemia and a large cephalohematoma. Which combination of mechanisms most appropriately explains the increased risk of bilirubin-induced brain injury?",
+   "ans": "Increased bilirubin production plus immature bilirubin handling",
+   "hash": "e5ex21",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "49. Which condition increases the risk of significant unconjugated hyperbilirubinemia because of increased bilirubin production?",
+   "ans": "Hemolysis",
+   "hash": "1b192cs",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A 33-week preterm infant has a bilirubin of 11 mg/dL at 48 hours. Why is this level more dangerous than the same level in a term infant?",
+   "ans": "Preterm infants have a more permeable blood-brain barrier and lower bilirubin binding",
+   "hash": "1bmt20u",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-44": [
+  {
+   "stem": "4. Which neurological finding is particularly characteristic of more advanced bilirubin encephalopathy?",
+   "ans": "Hypertonia with arching of the neck and back",
+   "hash": "14os3jh",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "58. A severely jaundiced newborn becomes hypotonic, lethargic and has a poor suck. What complication should be suspected?",
+   "ans": "Acute bilirubin encephalopathy",
+   "hash": "1dk19wm",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A jaundiced newborn is lethargic with a poor suck, then develops hypertonia with neck arching. Which stage of bilirubin injury is this?",
+   "ans": "Progression to advanced acute bilirubin encephalopathy",
+   "hash": "1k7mmbe",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-47": [
+  {
+   "stem": "11. Which form of bilirubin is normally increased in uncomplicated physiological neonatal jaundice?",
+   "ans": "Unconjugated bilirubin",
+   "hash": "n36340",
+   "tag": "Lecture 3"
+  }
+ ],
+ "3-15": [
+  {
+   "stem": "12. A newborn develops jaundice, poor feeding and increasing lethargy. Serum bilirubin is markedly elevated. Which principle is most important in preventing permanent neurological injury?",
+   "ans": "Recognize severe hyperbilirubinemia early and institute appropriate urgent treatment",
+   "hash": "waehsg",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "30. A newborn has jaundice with predominantly conjugated hyperbilirubinemia. Which diagnosis should be considered particularly seriously?",
+   "ans": "Biliary obstruction/cholestasis",
+   "hash": "15oi4es",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "46. Which combination of findings should prompt urgent treatment of severe neonatal hyperbilirubinemia rather than simple observation?",
+   "ans": "Severe jaundice with neurological abnormalities",
+   "hash": "66qc4s",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "56. Which finding is most concerning in a jaundiced newborn?",
+   "ans": "Jaundice associated with poor feeding and lethargy",
+   "hash": "8etwah",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A newborn has jaundice with a direct bilirubin fraction above 20 percent of the total. Which group of causes should be considered?",
+   "ans": "Cholestatic liver disease and biliary obstruction",
+   "hash": "dmm85d",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-10": [
+  {
+   "stem": "13. The major neurotoxic form responsible for bilirubin-induced neurological injury is which of the following?",
+   "ans": "Unconjugated bilirubin that is unbound to albumin",
+   "hash": "xfbfmw",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "57. Why are preterm infants particularly vulnerable to bilirubin-induced brain injury?",
+   "ans": "Their blood-brain barrier and bilirubin-binding capacity are less mature",
+   "hash": "1n2t7pq",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "Which set of findings fits physiological jaundice in a term newborn?",
+   "ans": "Starts after 24 hours, peaks around day 3 to 4, resolves within two weeks, baby feeding well",
+   "hash": "159zwhm",
+   "tag": "Group discussion · lecture 3"
+  },
+  {
+   "stem": "Which bilirubin fraction is particularly important in bilirubin neurotoxicity?",
+   "ans": "Unconjugated bilirubin that is not bound to albumin",
+   "hash": "1yooi1z",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "3-12": [
+  {
+   "stem": "18. Which neurological sequela is classically associated with chronic bilirubin-induced neurological dysfunction?",
+   "ans": "Choreoathetoid cerebral palsy",
+   "hash": "lmvoue",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "What is chronic bilirubin encephalopathy (kernicterus)?",
+   "ans": "Chronic neurological dysfunction from bilirubin injury, with choreoathetoid cerebral palsy and deafness",
+   "hash": "u7jpfa",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "3-20": [
+  {
+   "stem": "24. A newborn with severe unconjugated hyperbilirubinemia is lethargic and hypotonic. Which finding would indicate progression toward severe acute bilirubin encephalopathy?",
+   "ans": "Hypertonia, retrocollis and opisthotonus",
+   "hash": "1wjrwli",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "67. A newborn with severe hyperbilirubinemia develops retrocollis and opisthotonus. These findings indicate which of the following?",
+   "ans": "Advanced acute bilirubin encephalopathy",
+   "hash": "14c1ck4",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "68. A newborn with severe jaundice initially becomes lethargic and feeds poorly. Several hours later, the infant develops generalized hypertonia and arching. What is the best interpretation?",
+   "ans": "Progression of acute bilirubin encephalopathy",
+   "hash": "dsxirs",
+   "tag": "Lecture 3"
+  }
+ ],
+ "3-33": [
+  {
+   "stem": "25. What is the main therapeutic effect of phototherapy in significant unconjugated neonatal hyperbilirubinemia?",
+   "ans": "It converts bilirubin into more water-soluble forms that can be excreted",
+   "hash": "1hemj1i",
+   "tag": "Lecture 3"
+  }
+ ],
+ "3-8": [
+  {
+   "stem": "33. A newborn has jaundice at 18 hours of life. The infant is otherwise apparently well. Which approach is most appropriate?",
+   "ans": "Treat the jaundice as potentially pathological and investigate promptly",
+   "hash": "w0qdv2",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "50. Which feature most strongly suggests that neonatal jaundice is pathological rather than physiological?",
+   "ans": "Jaundice appearing during the first 24 hours",
+   "hash": "fgzvwm",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A 5-day-old breastfed infant is jaundiced, has lost 12 percent of birth weight and has a sodium of 158 mmol/L. What is the priority?",
+   "ans": "Correct the dehydration and support feeding while treating the jaundice",
+   "hash": "w69fm4",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-43": [
+  {
+   "stem": "42. Kernicterus refers primarily to which of the following?",
+   "ans": "Chronic neurological injury associated with bilirubin deposition in specific brain regions",
+   "hash": "1lpa8iz",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "Kernicterus (bilirubin encephalopathy) in a term infant typically develops when unconjugated bilirubin exceeds:",
+   "ans": "20 mg/dL, with deposition in the basal ganglia",
+   "hash": "1fd1vy0",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "What is acute bilirubin encephalopathy?",
+   "ans": "The acute neurological syndrome from bilirubin deposition in the basal ganglia",
+   "hash": "16ezpcm",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "2-12": [
+  {
+   "stem": "45. A 5-day-old breastfed infant has excessive weight loss, poor feeding and marked jaundice. Serum sodium is 160 mmol/L. What is the most likely diagnosis?",
+   "ans": "Hypernatremic dehydration",
+   "hash": "ei7qyu",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "9. A newborn feeds poorly for his first two days. He has lost weight, his mucous membranes are dry and his serum sodium is high. Which consequence of inadequate homeostasis is this?",
+   "ans": "Dehydration with hyper-electrolytaemia",
+   "hash": "pwo9td",
+   "tag": "Retention · lecture 1"
+  }
+ ],
+ "3-32": [
+  {
+   "stem": "64. A healthy term newborn develops mild jaundice at 60 hours of age. The baby is feeding well and examination is otherwise normal. What is the most likely explanation?",
+   "ans": "Physiological jaundice",
+   "hash": "1xwpdau",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A healthy term newborn becomes jaundiced on the 2nd day of life. The total bilirubin is 10 mg/dL, the baby is in good general condition, and the jaundice disappears by day 9. This pattern is characteristic of:",
+   "ans": "Physiological jaundice",
+   "hash": "f0k2qb",
+   "tag": "Lecture 3"
+  },
+  {
+   "stem": "A term newborn is jaundiced at 40 hours, feeding well, with a bilirubin of 9 mg/dL and no haemolysis. Which statement is correct?",
+   "ans": "This pattern is compatible with physiological jaundice",
+   "hash": "bsx644",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-22": [
+  {
+   "stem": "An Rh-negative mother delivers an Rh-positive baby. To prevent Rh hemolytic disease in future pregnancies, she should receive:",
+   "ans": "Anti-D globulin 300 micrograms IM within 72 hours of delivery",
+   "hash": "o018jp",
+   "tag": "Lecture 3"
+  }
+ ],
+ "2-51": [
+  {
+   "stem": "11. A newborn kept in an overheated room becomes irritable and hyperthermic, with flushed skin and visible sweating. He feeds poorly but has no other symptoms. Which response explains these findings?",
+   "ans": "Cutaneous vasodilatation with increased sweating",
+   "hash": "i11onb",
+   "tag": "Retention · lecture 1"
+  }
+ ],
+ "3-7": [
+  {
+   "stem": "A 4-week-old infant is jaundiced with pale stools and dark urine. Bilirubin is mostly direct. What does the pale stool indicate?",
+   "ans": "Obstructed bile flow, so cholestasis must be investigated urgently",
+   "hash": "17jn1jl",
+   "tag": "Clinical case · assignment 5"
+  }
+ ],
+ "3-9": [
+  {
+   "stem": "A 3-week-old baby is brought because of yellow discoloration. Which distinction matters most at this age?",
+   "ans": "Conjugated cholestatic jaundice versus unconjugated hyperbilirubinaemia",
+   "hash": "mmk6dc",
+   "tag": "Clinical case · assignment 1"
+  },
+  {
+   "stem": "What are the criteria of breast milk jaundice?",
+   "ans": "Jaundice after the first week in a thriving breastfed infant, unconjugated, with no haemolysis or infection",
+   "hash": "1bejnpz",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "3-25": [
+  {
+   "stem": "A newborn becomes jaundiced in the first 24 hours. Which single question matters most first?",
+   "ans": "When did the jaundice start?",
+   "hash": "r1dk1l",
+   "tag": "Clinical case · GD"
+  }
+ ],
+ "3-3": [
+  {
+   "stem": "Why are newborns particularly prone to jaundice?",
+   "ans": "Higher red cell mass and shorter red cell life with immature hepatic conjugation",
+   "hash": "x868a3",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "3-6": [
+  {
+   "stem": "What is the bone marrow response to haemolysis in the newborn?",
+   "ans": "Increased red cell production with reticulocytosis",
+   "hash": "rblvdl",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "3-17": [
+  {
+   "stem": "What should be examined in a jaundiced newborn?",
+   "ans": "Level of jaundice, pallor, hepatosplenomegaly, hydration, stool colour and neurological state",
+   "hash": "1gj5kpe",
+   "tag": "Group discussion · lecture 3"
+  }
+ ],
+ "4-25": [
+  {
+   "stem": "1. A newborn with respiratory distress has central cyanosis. Which statement is the most appropriate?",
+   "ans": "Central cyanosis should be considered potentially significant and evaluated systematically",
+   "hash": "493ofa",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "7. Which finding represents central rather than peripheral cyanosis?",
+   "ans": "Bluish discoloration of the tongue and oral mucosa",
+   "hash": "1m733qu",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "44. A newborn has marked central cyanosis but only mild respiratory distress. Which diagnosis should be considered particularly carefully?",
+   "ans": "Cardiovascular disease causing cyanosis",
+   "hash": "f7y27o",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "77. A newborn examined six hours after birth has blue hands and feet, while his tongue and trunk are pink. He is warm, feeding and has a normal heart rate. How is this finding read?",
+   "ans": "Peripheral cyanosis, which may be normal",
+   "hash": "trz5u9",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "78. A newborn has blue lips and tongue while his trunk stays pink, and his oxygen saturation is 85 per cent in air. He is grunting slightly. What does this finding mean?",
+   "ans": "Central cyanosis, which always means a problem",
+   "hash": "19t17u0",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "88. A newborn has bluish hands and feet on his first day after being nursed in a cold room. His trunk is pink and he is feeding. What is this?",
+   "ans": "Acrocyanosis, common in the first day",
+   "hash": "14h4zzd",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "A newborn has central cyanosis with only mild respiratory distress and a normal chest X-ray. What should be suspected?",
+   "ans": "A cyanotic congenital heart lesion",
+   "hash": "1w3vfxz",
+   "tag": "Clinical case · respiratory"
+  }
+ ],
+ "4-15": [
+  {
+   "stem": "6. A newborn develops respiratory distress accompanied by lethargy, poor feeding, and temperature instability. Which diagnosis should receive particular consideration?",
+   "ans": "Neonatal pneumonia",
+   "hash": "1b4lxl7",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "18. A newborn initially diagnosed with TTN develops increasing oxygen requirements, lethargy, poor feeding, and temperature instability. What is the best next step?",
+   "ans": "Reassess for another or additional pathology",
+   "hash": "w4p2nj",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "40. A term infant develops tachypnea after cesarean delivery. Six hours later, the infant is more distressed, lethargic, and has temperature instability. Which finding most strongly argues against uncomplicated TTN?",
+   "ans": "Progressive deterioration with systemic manifestations",
+   "hash": "1achba7",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "4-17": [
+  {
+   "stem": "26. Which mechanism is most directly involved in respiratory disease caused by meconium aspiration?",
+   "ans": "Airway obstruction and inflammatory lung injury",
+   "hash": "1iscvmz",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "38. A post-term infant is born through meconium-stained amniotic fluid and develops severe respiratory distress and hypoxemia. Which diagnosis is most likely?",
+   "ans": "Meconium aspiration syndrome",
+   "hash": "1wxn6lc",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "73. Which finding most strongly favors meconium aspiration syndrome?",
+   "ans": "Meconium-stained amniotic fluid followed by respiratory distress",
+   "hash": "h2dhmp",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "4-6": [
+  {
+   "stem": "27. A newborn has respiratory distress, cyanosis, and poor feeding. Which approach is most appropriate?",
+   "ans": "Evaluate respiratory and cardiovascular causes of cyanosis",
+   "hash": "1p86xrq",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "37. A newborn becomes cyanotic shortly after birth. The cyanosis disappears when the infant cries and worsens when the mouth is closed. What is the most likely diagnosis?",
+   "ans": "Bilateral choanal atresia",
+   "hash": "1gys89l",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "Which non-pulmonary causes can produce respiratory distress in a newborn?",
+   "ans": "Cardiac disease, metabolic acidosis, sepsis, anaemia and airway obstruction",
+   "hash": "mphlb9",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-7": [
+  {
+   "stem": "28. A 29-week infant develops respiratory distress immediately after birth. There is no meconium exposure. The infant requires progressively increasing respiratory support. Which diagnosis is most likely?",
+   "ans": "RDS",
+   "hash": "1cuyscz",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "31. Which combination most strongly favors RDS over TTN?",
+   "ans": "Very preterm infant + respiratory distress beginning soon after birth",
+   "hash": "1vafbyu",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "39. A preterm infant with respiratory distress has increasing oxygen requirements. Which combination of findings would most strongly support RDS?",
+   "ans": "Prematurity + early onset + progressive respiratory disease",
+   "hash": "918wju",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "50. The fundamental abnormality responsible for respiratory distress syndrome is which of the following?",
+   "ans": "Pulmonary surfactant deficiency",
+   "hash": "c2curh",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "7. A preterm infant of 30 weeks develops progressive alveolar collapse during expiration and needs increasing oxygen. His chest radiograph shows low lung volumes. Which function of surfactant is deficient?",
+   "ans": "Reducing surface tension at the air-fluid interface",
+   "hash": "1g1xuq7",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "29. The alveoli of a newborn stay open between his breaths and his oxygen saturation remains normal in air. Which adjustment does this represent?",
+   "ans": "Maintenance of respiration by surfactant",
+   "hash": "2ehfip",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "154. An infant of a diabetic mother develops respiratory distress soon after birth. Which cause explains his RDS?",
+   "ans": "Decreased production of surfactant",
+   "hash": "lvt9do",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "4-9": [
+  {
+   "stem": "34. A newborn has respiratory distress. The clinician must distinguish among RDS, TTN, pneumonia, and MAS. Which combination of information is most useful?",
+   "ans": "Gestational age, delivery history, onset, associated findings, and clinical course",
+   "hash": "sl0pqh",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "Why can pneumonia be difficult to distinguish from RDS in a preterm infant?",
+   "ans": "Both present with early respiratory distress and similar chest signs",
+   "hash": "1q5d2eo",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-5": [
+  {
+   "stem": "45. A 28-week preterm infant develops tachypnea, grunting, and subcostal retractions shortly after birth. Which diagnosis is most likely?",
+   "ans": "Respiratory distress syndrome",
+   "hash": "ov7nzo",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "Which causes of respiratory distress in the newborn are pulmonary?",
+   "ans": "RDS, TTN, meconium aspiration and pneumonia",
+   "hash": "f7jj9q",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-23": [
+  {
+   "stem": "49. A premature infant with RDS develops sudden worsening respiratory distress and recurrent apnea. Which approach is most appropriate?",
+   "ans": "Reassess for complications and additional pathology while continuing appropriate stabilization",
+   "hash": "15mbt50",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "4-8": [
+  {
+   "stem": "52. Which newborn has the highest risk of developing respiratory distress syndrome?",
+   "ans": "27-week infant born prematurely",
+   "hash": "o1w11i",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "A 35-week infant develops respiratory distress in the first hours and the mother had prolonged rupture of membranes. What is the most likely diagnosis and why is it hard to separate from RDS?",
+   "ans": "Neonatal pneumonia; both present with early distress and similar chest signs",
+   "hash": "170gk26",
+   "tag": "Clinical case · respiratory"
+  },
+  {
+   "stem": "A term baby delivered by caesarean section has tachypnoea that worsens over six hours, with lethargy and poor feeding. What is the right step?",
+   "ans": "Reassess for pneumonia or another pathology rather than assuming TTN",
+   "hash": "1f8up0k",
+   "tag": "Clinical case · respiratory"
+  }
+ ],
+ "4-14": [
+  {
+   "stem": "67. Which combination most strongly favors TTN over RDS?",
+   "ans": "Term infant + cesarean delivery + improving tachypnea",
+   "hash": "q0sd4j",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "155. An infant of a diabetic mother is born by caesarean section and breathes fast in the first hours. Which cause is described?",
+   "ans": "Retained fetal lung fluid after caesarean",
+   "hash": "15dfa2k",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "Cyanosis in neonates ...the correct statement is?",
+   "ans": "Occur when reduced hb is more than 5",
+   "hash": "fdt7ou",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "A term 4.2 kg girl delivered by caesarean section with clear liquor cries at once then develops tachypnoea with mild retractions. Chest X-ray shows fluid in the fissures. What is the diagnosis?",
+   "ans": "Transient tachypnoea of the newborn",
+   "hash": "1fp5pov",
+   "tag": "Clinical case · respiratory"
+  },
+  {
+   "stem": "What is the clinical picture of transient tachypnoea of the newborn?",
+   "ans": "Tachypnoea with mild retractions, sometimes mild cyanosis, improving within days",
+   "hash": "xjgo3x",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-10": [
+  {
+   "stem": "48. A preterm infant at 27 weeks needs ventilation for weeks and develops chronic lung changes. Which respiratory complication of prematurity is this?",
+   "ans": "Bronchopulmonary dysplasia",
+   "hash": "11f26g8",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "50. A preterm infant at 28 weeks has grunting, recession and a chest film showing collapsed alveoli. Which respiratory complication of prematurity is this?",
+   "ans": "Respiratory distress syndrome",
+   "hash": "1x10hza",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "A post-term infant is delivered through thick meconium and develops distress with patchy infiltrates and hyperinflation. What is the mechanism?",
+   "ans": "Airway obstruction and chemical pneumonitis from meconium",
+   "hash": "gbiy5p",
+   "tag": "Clinical case · respiratory"
+  },
+  {
+   "stem": "A term newborn develops tachypnoea with grunting and cyanosis within hours of an uneventful vaginal delivery. Chest X-ray shows a ground-glass pattern. What is the diagnosis?",
+   "ans": "Respiratory distress syndrome",
+   "hash": "uqfgva",
+   "tag": "Clinical case · respiratory"
+  }
+ ],
+ "4-13": [
+  {
+   "stem": "76. A baby born at 30 weeks is being resuscitated in the delivery room. Which approach is described?",
+   "ans": "Intubation and ventilation for most babies under 32 weeks",
+   "hash": "1qu30y9",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "4-20": [
+  {
+   "stem": "A 4.5-kg male infant is born via cesarean section at 41 weeks gestation in meconium stained amniotic fluid. At birth he is noted to have a low heart rate, poor muscle tone, and no spontaneous respirations. Which of the following procedures would be recommended in this infant?",
+   "ans": "Endotracheal intubation and Suctioning before the infant's first breath",
+   "hash": "mvxr9e",
+   "tag": "Lecture 4 · respiratory"
+  },
+  {
+   "stem": "What is the treatment of meconium aspiration syndrome?",
+   "ans": "Supportive care with oxygen and ventilation as needed, plus antibiotics when infection is suspected",
+   "hash": "1pcpwdp",
+   "tag": "Group discussion · respiratory"
+  },
+  {
+   "stem": "What is the main complication to watch for during ventilation of a newborn with respiratory distress?",
+   "ans": "Pneumothorax from barotrauma or uneven ventilation",
+   "hash": "1xt60l8",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-21": [
+  {
+   "stem": "Significant apnea in a newborn is defined as cessation of breathing:",
+   "ans": "For longer than 20 seconds, or for any duration if accompanied by cyanosis and bradycardia",
+   "hash": "6wd80k",
+   "tag": "Lecture 4 · respiratory"
+  }
+ ],
+ "1-49": [
+  {
+   "stem": "214. Resuscitation of a newborn fails because of central apnea that does not respond to stimulation. Which cause underlies it?",
+   "ans": "A brain insult from haemorrhage or hypoxia",
+   "hash": "1sjxq2i",
+   "tag": "Retention · lecture 1"
+  }
+ ],
+ "2-49": [
+  {
+   "stem": "196. A cold newborn has cool extremities with acrocyanosis and sclerema. Which system is being described?",
+   "ans": "The skin and subcutaneous tissue",
+   "hash": "109wm2i",
+   "tag": "Retention · lecture 2"
+  }
+ ],
+ "4-12": [
+  {
+   "stem": "A 29-week infant on CPAP develops sudden worsening with recurrent apnoea. Which complications should be excluded first?",
+   "ans": "Pneumothorax, sepsis and a blocked or displaced tube",
+   "hash": "cje7i0",
+   "tag": "Clinical case · respiratory"
+  },
+  {
+   "stem": "What are the principles of treatment of respiratory distress syndrome?",
+   "ans": "Warmth, oxygen and CPAP, surfactant, and ventilation when needed",
+   "hash": "1soq5on",
+   "tag": "Group discussion · respiratory"
+  },
+  {
+   "stem": "What are the causes of neonatal apnoea?",
+   "ans": "Prematurity, sepsis, hypoglycaemia, hypothermia, anaemia and neurological insult",
+   "hash": "trez01",
+   "tag": "Group discussion · respiratory"
+  },
+  {
+   "stem": "What is the initial management of an apnoeic newborn in the unit?",
+   "ans": "Stimulate, position the airway, ensure warmth and oxygenation, and investigate the cause",
+   "hash": "1mstxh7",
+   "tag": "Group discussion · respiratory"
+  }
+ ],
+ "4-26": [
+  {
+   "stem": "A newborn has severe distress at birth, a scaphoid abdomen and bowel sounds in the left chest. Which emergency is this?",
+   "ans": "Congenital diaphragmatic hernia",
+   "hash": "15owzna",
+   "tag": "Clinical case · respiratory"
+  }
+ ],
+ "5-20": [
+  {
+   "stem": "4. A neonate with suspected congenital diaphragmatic hernia requires respiratory stabilization. Which intervention should be avoided?",
+   "ans": "Bag-mask ventilation",
+   "hash": "1yhw790",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "12. A 3-week-old infant develops unilateral breast swelling, redness, warmth, and tenderness. The infant has no congenital breast mass and is febrile. Which organism is commonly implicated?",
+   "ans": "Staphylococcus aureus",
+   "hash": "37bpzf",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "17. Which action should be specifically avoided in neonatal mastitis?",
+   "ans": "Repeated squeezing or manipulation of the breast",
+   "hash": "1hnx9mp",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A newborn has a red swollen umbilical stump with foul-smelling purulent discharge and surrounding cellulitis. What is the diagnosis and the concern?",
+   "ans": "Omphalitis, with a risk of systemic spread and sepsis",
+   "hash": "u02hu",
+   "tag": "Clinical case · infections"
+  }
+ ],
+ "5-5": [
+  {
+   "stem": "8. A newborn has cataracts, a continuous cardiac murmur, and microcephaly. Which congenital infection should be strongly suspected?",
+   "ans": "Rubella",
+   "hash": "1amccv",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-9": [
+  {
+   "stem": "10. A premature neonate receiving prolonged parenteral nutrition develops lethargy, apnea, temperature instability, and poor perfusion. Which factor has increased this infant's risk of late-onset sepsis?",
+   "ans": "Prolonged hospitalization and invasive procedures",
+   "hash": "yesoz2",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "61. A 9-day-old premature infant develops apnea, poor feeding, lethargy, and abdominal distension. He has been hospitalized since birth and has an intravenous catheter. Which classification is most appropriate?",
+   "ans": "Late-onset neonatal sepsis",
+   "hash": "80a8de",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A 20-day-old preterm infant in the unit develops fever, poor feeding and lethargy. What is the diagnosis and why is he at risk?",
+   "ans": "Late-onset sepsis; prematurity, prolonged stay and invasive lines",
+   "hash": "1vv5b5r",
+   "tag": "Clinical case · infections"
+  }
+ ],
+ "5-18": [
+  {
+   "stem": "11. What is an appropriate treatment for a small uncomplicated umbilical granuloma?",
+   "ans": "Silver nitrate application with protection of surrounding skin",
+   "hash": "2a5rxa",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "14. A newborn has a small, moist, pink-red mass at the umbilicus with minimal serosanguineous discharge. The infant is otherwise well. What is the most likely diagnosis?",
+   "ans": "Umbilical granuloma",
+   "hash": "88zbo4",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-7": [
+  {
+   "stem": "13. Which finding most strongly favors congenital toxoplasmosis over congenital CMV?",
+   "ans": "Chorioretinitis with hydrocephalus",
+   "hash": "4yxyna",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "47. A newborn suspected of having congenital CMV infection is 10 days old. Which specimen is particularly useful for confirming congenital infection?",
+   "ans": "Urine or saliva for CMV PCR",
+   "hash": "1qof71b",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "60. A term newborn has microcephaly, petechiae, hepatosplenomegaly, thrombocytopenia, and intracranial calcifications located predominantly around the ventricles. Which congenital infection is most likely?",
+   "ans": "Cytomegalovirus infection",
+   "hash": "1948e9w",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A newborn whose mother had a febrile illness in the first trimester has a cataract, a patent ductus arteriosus and hepatosplenomegaly. What is the most likely diagnosis?",
+   "ans": "Congenital rubella syndrome",
+   "hash": "1wyfvw9",
+   "tag": "Clinical case · infections"
+  },
+  {
+   "stem": "A newborn has microcephaly, petechiae, hepatosplenomegaly and periventricular calcifications. Which congenital infection fits?",
+   "ans": "Cytomegalovirus",
+   "hash": "18fphv8",
+   "tag": "Clinical case · infections"
+  }
+ ],
+ "5-24": [
+  {
+   "stem": "15. A newborn has severe respiratory distress immediately after birth, a markedly scaphoid abdomen, and reduced breath sounds on the left side. Which diagnosis is most likely?",
+   "ans": "Congenital diaphragmatic hernia",
+   "hash": "vwayt4",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "20. What is the major physiologic problem responsible for severe respiratory compromise in congenital diaphragmatic hernia?",
+   "ans": "Pulmonary hypoplasia with pulmonary hypertension",
+   "hash": "1xkdjdv",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-17": [
+  {
+   "stem": "19. A clinically symptomatic neonate has significant risk factors for sepsis. What is the most appropriate approach?",
+   "ans": "Obtain appropriate cultures/sepsis evaluation and start empirical antibiotics",
+   "hash": "7ht0t5",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "56. A 12-day-old infant has a red, swollen umbilical stump with foulsmelling purulent discharge. What is the most likely diagnosis?",
+   "ans": "Omphalitis",
+   "hash": "1cen1xp",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "74. Which antibiotic combination is traditionally used as empirical initial therapy for suspected neonatal bacterial sepsis in the lecture framework?",
+   "ans": "Ampicillin/penicillin plus gentamicin",
+   "hash": "i46899",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "What is the empirical antibiotic treatment for suspected neonatal sepsis?",
+   "ans": "Ampicillin plus gentamicin, adjusted to the unit's policy and the culture",
+   "hash": "gbnile",
+   "tag": "Group discussion · lecture 5"
+  }
+ ],
+ "5-27": [
+  {
+   "stem": "25. A newborn has bilious vomiting, and abdominal X-ray demonstrates a classic double-bubble appearance with little distal bowel gas. Which diagnosis is most likely?",
+   "ans": "Duodenal atresia",
+   "hash": "105vokl",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "72. A neonate with bilious vomiting suddenly becomes pale and develops abdominal tenderness and circulatory instability. Which diagnosis requires urgent consideration?",
+   "ans": "Malrotation with midgut volvulus",
+   "hash": "3hwmeh",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A 3-day-old infant has severe bilious vomiting and a distended abdomen. X-ray shows a double bubble. What is the diagnosis?",
+   "ans": "Duodenal atresia",
+   "hash": "1lokwv3",
+   "tag": "Clinical case · infections"
+  },
+  {
+   "stem": "What are the radiological signs of small intestinal obstruction in the newborn?",
+   "ans": "Multiple air-fluid levels with distended loops",
+   "hash": "18f2ov8",
+   "tag": "Group discussion · lecture 5"
+  },
+  {
+   "stem": "Which surgical emergency presents with bilious vomiting in the first days of life?",
+   "ans": "Duodenal atresia, malrotation with volvulus and small bowel obstruction",
+   "hash": "lzid0t",
+   "tag": "Group discussion · lecture 5"
+  }
+ ],
+ "5-25": [
+  {
+   "stem": "33. A newborn with suspected esophageal atresia undergoes an X-ray after an orogastric tube is inserted. The tube is seen coiled in the upper esophageal pouch. What does this finding support?",
+   "ans": "Esophageal atresia",
+   "hash": "1o9fr0c",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "48. A newborn with esophageal atresia is awaiting surgery. Which immediate measure is most important to reduce aspiration?",
+   "ans": "Keep the infant NPO and provide appropriate suction/positioning",
+   "hash": "6lnp4m",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "53. A newborn has excessive salivation, choking, coughing, and cyanosis during the first attempted feed. A feeding tube cannot be advanced into the stomach. Which diagnosis is most likely?",
+   "ans": "Esophageal atresia with or without TEF",
+   "hash": "1st8f45",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A newborn's first feed causes choking, coughing and cyanosis, and a nasogastric tube coils in the upper chest. What is the diagnosis and the immediate step?",
+   "ans": "Oesophageal atresia with tracheo-oesophageal fistula; stop feeds and keep the airway clear",
+   "hash": "qxfnja",
+   "tag": "Clinical case · infections"
+  }
+ ],
+ "5-4": [
+  {
+   "stem": "35. A newborn has hydrocephalus, chorioretinitis, and intracranial calcifications. Which diagnosis is most likely?",
+   "ans": "Congenital toxoplasmosis",
+   "hash": "1rlo103",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "1. A term newborn is examined on the first day and has a small head, a cataract in the right eye and scattered purpuric spots. The mother had a febrile illness in the second trimester. By which route did the infection most likely reach this baby?",
+   "ans": "Across the placenta before birth",
+   "hash": "kw57j6",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "4. A newborn has a generalised rash and a liver edge 4 cm below the costal margin. His mother's serology is positive for syphilis. Under which letter of the congenital infection group is this organism kept?",
+   "ans": "O, the others",
+   "hash": "gs3rt9",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "5. A newborn has hydrops, severe anaemia and a rising IgM titre. The mother recalls a bright red rash on the cheeks at 20 weeks. Which letter of the congenital group covers this organism?",
+   "ans": "O, the others",
+   "hash": "rzq95b",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "6. A preterm newborn has jaundice, a small liver and a mother who is a known carrier of a blood-borne virus. Under which letter of the congenital group is this organism kept?",
+   "ans": "O, the others",
+   "hash": "xbjm1a",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "How are neonatal infections classified?",
+   "ans": "Serious or superficial, and acquired before or after birth",
+   "hash": "w0ssu4",
+   "tag": "Group discussion · lecture 5"
+  },
+  {
+   "stem": "Which organisms are covered by the TORCH group?",
+   "ans": "Toxoplasma, others (syphilis, HIV, parvovirus), rubella, cytomegalovirus and herpes",
+   "hash": "gf1sh0",
+   "tag": "Group discussion · lecture 5"
+  }
+ ],
+ "5-6": [
+  {
+   "stem": "42. A 12-day-old infant develops grouped vesicular lesions around the mouth and eyes. The infant subsequently becomes lethargic and has seizures. What is the most appropriate etiologic diagnosis?",
+   "ans": "Neonatal herpes simplex virus infection",
+   "hash": "1l4fjgz",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-16": [
+  {
+   "stem": "43. Why is gonococcal ophthalmia neonatorum particularly urgent?",
+   "ans": "It can rapidly cause severe corneal damage",
+   "hash": "v04mni",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "57. A 2-day-old infant develops marked eyelid edema with copious thick purulent discharge from both eyes. Which diagnosis is most likely?",
+   "ans": "Gonococcal conjunctivitis",
+   "hash": "17jautb",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "What are the investigations for suspected neonatal sepsis?",
+   "ans": "Complete blood count, C-reactive protein, blood culture, and cerebrospinal fluid when indicated",
+   "hash": "19m6v59",
+   "tag": "Group discussion · lecture 5"
+  }
+ ],
+ "5-8": [
+  {
+   "stem": "46. A newborn develops respiratory distress, poor feeding, and temperature instability at 18 hours of life. The mother had prolonged rupture of membranes and fever during labor. Which diagnosis should be prioritized?",
+   "ans": "Early-onset neonatal sepsis",
+   "hash": "w8uo0v",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "8. A 12-day-old has a cluster of vesicles on an erythematous base over the scalp, and the mother reports a similar eruption on the labia. Which organism is most likely responsible?",
+   "ans": "Herpes simplex type 2",
+   "hash": "qb806w",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "A 12-hour-old boy is admitted with poor feeding, temperature instability and respiratory distress after prolonged rupture of membranes. What is the provisional diagnosis and the first action?",
+   "ans": "Early-onset neonatal sepsis; cultures then antibiotics without waiting",
+   "hash": "1nmfx38",
+   "tag": "Clinical case · infections"
+  },
+  {
+   "stem": "A term newborn whose mother had a prolonged febrile illness in labour develops grunting and poor feeding at 6 hours. Which diagnosis fits and what confirms it?",
+   "ans": "Early-onset sepsis; blood culture and sepsis screen",
+   "hash": "1lvg7d1",
+   "tag": "Clinical case · infections"
+  }
+ ],
+ "5-14": [
+  {
+   "stem": "54. A newborn has poor feeding, tachypnea, mottled skin, prolonged capillary refill, and lethargy. Which investigation provides definitive microbiologic evidence of bloodstream infection?",
+   "ans": "Blood culture",
+   "hash": "hsyt0a",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-10": [
+  {
+   "stem": "55. A preterm infant is initially well but has maternal chorioamnionitis and prolonged rupture of membranes. Which factor most strongly justifies close surveillance for early-onset sepsis?",
+   "ans": "Maternal intra-amniotic infection",
+   "hash": "1wp13fw",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-19": [
+  {
+   "stem": "58. A neonate with suspected bilateral choanal atresia becomes severely cyanotic. What is the immediate priority?",
+   "ans": "Oral airway/open-mouth airway support",
+   "hash": "1ivgdll",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "62. An infant develops conjunctivitis at 10 days of age with initially watery, then mucopurulent discharge. Which organism is most likely?",
+   "ans": "Chlamydia trachomatis",
+   "hash": "1ow1kug",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "3. A 7-day-old girl has white plaques on the buccal mucosa and a red, discharging umbilicus, but she feeds well and has no fever. Both infections belong to which group?",
+   "ans": "Superficial, acquired after birth",
+   "hash": "eusl2d",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "9. A 5-day-old has a patchy pneumonia that began on the first day, with conjunctival injection and a raised eosinophil count. The organism isolated is not one of the five letters of the congenital group. Which organism is it?",
+   "ans": "Chlamydia trachomatis",
+   "hash": "1j35aia",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-13": [
+  {
+   "stem": "64. Which finding is least useful as an isolated indicator of neonatal sepsis?",
+   "ans": "Fever must be present",
+   "hash": "jpyc0h",
+   "tag": "Lecture 5 · infections and surgical"
+  },
+  {
+   "stem": "Which clinical signs suggest late-onset sepsis in a preterm infant?",
+   "ans": "Apnoea, poor feeding, lethargy, temperature instability and abdominal distension",
+   "hash": "sxyd6j",
+   "tag": "Group discussion · lecture 5"
+  }
+ ],
+ "5-11": [
+  {
+   "stem": "66. A neonate with severe sepsis develops prolonged bleeding from venipuncture sites, thrombocytopenia, and abnormal coagulation tests. What complication is most likely?",
+   "ans": "Disseminated intravascular coagulation",
+   "hash": "4g2lyt",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "5-12": [
+  {
+   "stem": "2. A 3-day-old boy delivered after 30 hours of ruptured membranes has a bulging fontanelle and a positive cerebrospinal fluid culture. How is his infection best classified?",
+   "ans": "Serious, acquired after birth",
+   "hash": "1vovnd5",
+   "tag": "Lecture 5 · infections and surgical"
+  }
+ ],
+ "11-14": [
+  {
+   "stem": "49. A newborn's Apgar score is low at one and five minutes and he is still depressed. When is the score repeated?",
+   "ans": "At ten and twenty minutes after birth",
+   "hash": "162srjo",
+   "tag": "Retention · lecture 1"
+  }
+ ]
+}

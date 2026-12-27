@@ -452,3 +452,20 @@ textarea:focus-visible {
     font-weight: 600;
     font-variant-numeric: tabular-nums;
 }
+
+/* one-line explanation in Egyptian Arabic, at the top of a section */
+.k-hint {
+    margin: 0 0 16px;
+    padding: 10px 14px;
+    border-right: 2px solid var(--k-accent);
+    border-radius: 8px;
+    background: #f3f5f8;
+    color: #2f3a46;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: right;
+}
+
+.k-hint p {
+    margin: 0;
+}

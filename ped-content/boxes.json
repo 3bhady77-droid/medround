@@ -59,7 +59,18 @@
   "_aS": 1,
   "_line": "moderate depression, 0-3 indicates severe depression and"
  },
- "1uoq715": null,
+ "1uoq715": {
+  "l": 1,
+  "p": 13,
+  "x": 6.42,
+  "y": 46.5,
+  "w": 82.68,
+  "h": 8.86,
+  "_src": "global",
+  "_page": 13,
+  "_aS": 1,
+  "_line": "• Persistence of low Apgar score at 5 minutes increases the"
+ },
  "q679mx": {
   "l": 1,
   "p": 46,
@@ -156,7 +167,14 @@
   "_aS": 1,
   "_line": "Term newborn is delivered after 37-42 weeks of gestation."
  },
- "wlm80c": null,
+ "wlm80c": {
+  "l": 1,
+  "p": 24,
+  "x": 7,
+  "y": 79,
+  "w": 42,
+  "h": 17
+ },
  "hj2sar": {
   "l": 1,
   "p": 11,
@@ -205,8 +223,22 @@
   "_aS": 0,
   "_line": "contractions, placental abruption, ruptured uterus)"
  },
- "1l84403": null,
- "tj84yi": null,
+ "1l84403": {
+  "l": 1,
+  "p": 12,
+  "x": 9,
+  "y": 25,
+  "w": 30,
+  "h": 48
+ },
+ "tj84yi": {
+  "l": 1,
+  "p": 4,
+  "x": 6,
+  "y": 30,
+  "w": 86,
+  "h": 57
+ },
  "19giyet": {
   "l": 1,
   "p": 3,
@@ -463,7 +495,18 @@
   "_aS": 0,
   "_line": "30 sec. PPV & chest compression Monitor O2"
  },
- "1ccrhb5": null,
+ "1ccrhb5": {
+  "l": 1,
+  "p": 58,
+  "x": 6.42,
+  "y": 63.15,
+  "w": 78.72,
+  "h": 8.86,
+  "_src": "global",
+  "_page": 58,
+  "_aS": 1,
+  "_line": "a- Birth weight < 2.5 kg or >4 kg. b- Gestational age < 37"
+ },
  "df13u8": {
   "l": 1,
   "p": 18,
@@ -622,7 +665,14 @@
   "_aS": 0.4,
   "_line": "Breast feeding started immediately after birth. Why? a- Stimulation of milk secretion."
  },
- "1ujp1hh": null,
+ "1ujp1hh": {
+  "l": 1,
+  "p": 3,
+  "x": 6,
+  "y": 22,
+  "w": 88,
+  "h": 16
+ },
  "1ifki19": {
   "l": 1,
   "p": 42,
@@ -776,7 +826,18 @@
   "_aS": 0,
   "_line": "Table 7-4 Causes and clinical manifestations of respiratory distress and failure"
  },
- "gmcres": null,
+ "gmcres": {
+  "l": 4,
+  "p": 4,
+  "x": 5.53,
+  "y": 59.76,
+  "w": 23.35,
+  "h": 7.53,
+  "_src": "global",
+  "_page": 4,
+  "_aS": 1,
+  "_line": "2. Neonatal apnea"
+ },
  "tok2nk": {
   "l": 4,
   "p": 3,
@@ -1265,7 +1326,18 @@
  "j5ivmn": null,
  "jkpj1e": null,
  "195qysn": null,
- "zyro4s": null,
+ "zyro4s": {
+  "l": 4,
+  "p": 7,
+  "x": 9.29,
+  "y": 0,
+  "w": 67.09,
+  "h": 6.07,
+  "_src": "global",
+  "_page": 7,
+  "_aS": 0.8,
+  "_line": "1. Respiratory Distress Syndrome (Hyaline Membrane Disease"
+ },
  "79bkwv": {
   "l": 1,
   "p": 55,
@@ -1278,7 +1350,18 @@
   "_aS": 0.67,
   "_line": "• High risk newborns are infants who should be under close"
  },
- "8nhsmt": null,
+ "8nhsmt": {
+  "l": 2,
+  "p": 12,
+  "x": 58.4,
+  "y": 38.3,
+  "w": 31.04,
+  "h": 3.4,
+  "_src": "global",
+  "_page": 12,
+  "_aS": 0.6,
+  "_line": "23-27 weeks Term (37-42 weeks)"
+ },
  "13pfrig": {
   "l": 2,
   "p": 14,
@@ -1355,7 +1438,18 @@
   "_aS": 0,
   "_line": "B, Pathological conjugated hyperbilirubinemia: cholestasis"
  },
- "xfbfmw": null,
+ "xfbfmw": {
+  "l": 3,
+  "p": 43,
+  "x": 17.02,
+  "y": 47.5,
+  "w": 52.33,
+  "h": 5,
+  "_src": "global",
+  "_page": 43,
+  "_aS": 0.75,
+  "_line": ". unconjugated bilirubin e.g. Rh incompatibility"
+ },
  "mab5mm": null,
  "1svyhp8": {
   "l": 3,
@@ -1381,7 +1475,18 @@
   "_aS": 0,
   "_line": "1. Production: Rate overproduction of bilirubin"
  },
- "lmvoue": null,
+ "lmvoue": {
+  "l": 3,
+  "p": 44,
+  "x": 17.54,
+  "y": 70.17,
+  "w": 63.12,
+  "h": 7.27,
+  "_src": "global",
+  "_page": 44,
+  "_aS": 0.67,
+  "_line": "2. Chronic bilirubin encephalopathy| Kernicterus : post kern icteric cerebral pa"
+ },
  "rd4pu": {
   "l": 3,
   "p": 13,
@@ -1394,7 +1499,18 @@
   "_aS": 0,
   "_line": "1. Production: Rate overproduction of bilirubin"
  },
- "1wjrwli": null,
+ "1wjrwli": {
+  "l": 3,
+  "p": 44,
+  "x": 25.04,
+  "y": 35.37,
+  "w": 55.02,
+  "h": 6.2,
+  "_src": "global",
+  "_page": 44,
+  "_aS": 1,
+  "_line": "Hypertonia of extensors (opisthotonus and retrocollis), seizures irritability"
+ },
  "1hemj1i": {
   "l": 3,
   "p": 33,
@@ -1481,7 +1597,18 @@
  },
  "ei7qyu": null,
  "66qc4s": null,
- "1b192cs": null,
+ "1b192cs": {
+  "l": 3,
+  "p": 20,
+  "x": 6.07,
+  "y": 27.63,
+  "w": 68.59,
+  "h": 7.13,
+  "_src": "global",
+  "_page": 20,
+  "_aS": 1,
+  "_line": "1. Mild form: only laboratory evidence of mild hemolysis (15%)"
+ },
  "fgzvwm": {
   "l": 3,
   "p": 8,
@@ -1533,8 +1660,30 @@
   "_aS": 0,
   "_line": "In physiologic jaundice"
  },
- "14c1ck4": null,
- "dsxirs": null,
+ "14c1ck4": {
+  "l": 3,
+  "p": 44,
+  "x": 17.54,
+  "y": 17.77,
+  "w": 27.89,
+  "h": 6.07,
+  "_src": "global",
+  "_page": 44,
+  "_aS": 1,
+  "_line": "1. Acute bilirubin encephalopathy"
+ },
+ "dsxirs": {
+  "l": 3,
+  "p": 43,
+  "x": 13.04,
+  "y": 15.77,
+  "w": 68.89,
+  "h": 5.53,
+  "_src": "global",
+  "_page": 43,
+  "_aS": 1,
+  "_line": "form of acute encephalopathy only progression to chronic encephalopathy and"
+ },
  "1eyzvvl": {
   "l": 3,
   "p": 36,
@@ -1609,9 +1758,42 @@
   "_aS": 0,
   "_line": "= Stimulus: introduce a nipple or a finger in infant’s mouth. = Positive respons"
  },
- "lyx4c8": null,
- "1gr2he7": null,
- "1ql0x2s": null,
+ "lyx4c8": {
+  "l": 1,
+  "p": 5,
+  "x": 8.3,
+  "y": 38.48,
+  "w": 85.03,
+  "h": 8.86,
+  "_src": "global",
+  "_page": 5,
+  "_aS": 1,
+  "_line": "absorption, and of loss through ventilation, perspiration and"
+ },
+ "1gr2he7": {
+  "l": 1,
+  "p": 5,
+  "x": 8.3,
+  "y": 67.09,
+  "w": 79.84,
+  "h": 8.86,
+  "_src": "global",
+  "_page": 5,
+  "_aS": 0.67,
+  "_line": "overhydration, hypo/hyper electrolytemia or retention of"
+ },
+ "1ql0x2s": {
+  "l": 1,
+  "p": 6,
+  "x": 8.3,
+  "y": 69.24,
+  "w": 82.41,
+  "h": 8.86,
+  "_src": "global",
+  "_page": 6,
+  "_aS": 0.67,
+  "_line": "and mucous membranes, gastric acidity and phagocytosis."
+ },
  "v418jm": {
   "l": 2,
   "p": 14,
@@ -1807,7 +1989,18 @@
   "_line": "* Time of appearance of jaundice"
  },
  "x868a3": null,
- "1be3jj0": null,
+ "1be3jj0": {
+  "l": 3,
+  "p": 33,
+  "x": 6.97,
+  "y": 34.43,
+  "w": 14.02,
+  "h": 3.93,
+  "_src": "global",
+  "_page": 33,
+  "_aS": 1,
+  "_line": "Unconjugated Bilirubin"
+ },
  "159zwhm": {
   "l": 3,
   "p": 10,
@@ -1820,10 +2013,32 @@
   "_aS": 0,
   "_line": "3. Conjugation: decrease activity of Glucuronyl transferase enzvme."
  },
- "1yooi1z": null,
+ "1yooi1z": {
+  "l": 3,
+  "p": 43,
+  "x": 17.02,
+  "y": 47.5,
+  "w": 52.33,
+  "h": 5,
+  "_src": "global",
+  "_page": 43,
+  "_aS": 0.75,
+  "_line": ". unconjugated bilirubin e.g. Rh incompatibility"
+ },
  "34v4cg": null,
  "yg4405": null,
- "jfhpx0": null,
+ "jfhpx0": {
+  "l": 3,
+  "p": 25,
+  "x": 12.97,
+  "y": 16.7,
+  "w": 75.94,
+  "h": 8.07,
+  "_src": "global",
+  "_page": 25,
+  "_aS": 1,
+  "_line": "At <24 h of age ABO incompatibility - Congenital infections"
+ },
  "rblvdl": {
   "l": 3,
   "p": 6,
@@ -1889,7 +2104,18 @@
  "1m733qu": null,
  "w4p2nj": null,
  "1iscvmz": null,
- "1p86xrq": null,
+ "1p86xrq": {
+  "l": 4,
+  "p": 14,
+  "x": 6.67,
+  "y": 51.23,
+  "w": 80.36,
+  "h": 4.6,
+  "_src": "global",
+  "_page": 14,
+  "_aS": 0.6,
+  "_line": "1. Mild respiratory distress: tachypnea and minimal retractions (may be cyanosis"
+ },
  "1cuyscz": {
   "l": 4,
   "p": 7,
@@ -2364,7 +2590,18 @@
   "_aS": 1,
   "_line": "c- Meconium-stained nails, skin, vernix, umbilical cord."
  },
- "t8kccl": null,
+ "t8kccl": {
+  "l": 2,
+  "p": 38,
+  "x": 7.23,
+  "y": 52.46,
+  "w": 78.76,
+  "h": 8.36,
+  "_src": "global",
+  "_page": 38,
+  "_aS": 0.75,
+  "_line": "1. High incidence of birth injuries as brachial plexus, phrenic"
+ },
  "1ugkzjj": null,
  "109wm2i": {
   "l": 2,
@@ -2402,7 +2639,18 @@
   "_aS": 0,
   "_line": "Diabetic mother Premature rupture of membranes"
  },
- "gbiy5p": null,
+ "gbiy5p": {
+  "l": 4,
+  "p": 20,
+  "x": 8.32,
+  "y": 13.63,
+  "w": 75.19,
+  "h": 5.8,
+  "_src": "global",
+  "_page": 20,
+  "_aS": 1,
+  "_line": "Pneumonia (Chemical pneumonitis and secondary bacterial infections)"
+ },
  "uqfgva": {
   "l": 4,
   "p": 10,
@@ -2418,7 +2666,18 @@
  "1huffb6": null,
  "1f8up0k": null,
  "cje7i0": null,
- "1w3vfxz": null,
+ "1w3vfxz": {
+  "l": 4,
+  "p": 26,
+  "x": 3.07,
+  "y": 40.43,
+  "w": 56.37,
+  "h": 6.2,
+  "_src": "global",
+  "_page": 26,
+  "_aS": 0.75,
+  "_line": "B- Congenital cyanotic heart disease: may be due to:"
+ },
  "15owzna": {
   "l": 4,
   "p": 26,
@@ -2528,8 +2787,30 @@
   "_aS": 0,
   "_line": "4. Correction of hypoxia : Oxygen, mechanical ventilation, High frequency ventil"
  },
- "1yhw790": null,
- "1amccv": null,
+ "1yhw790": {
+  "l": 5,
+  "p": 24,
+  "x": 4.5,
+  "y": 22.03,
+  "w": 37.56,
+  "h": 4.73,
+  "_src": "global",
+  "_page": 24,
+  "_aS": 1,
+  "_line": "mask ventilation is contraindicated"
+ },
+ "1amccv": {
+  "l": 5,
+  "p": 4,
+  "x": 3.75,
+  "y": 81.77,
+  "w": 38.53,
+  "h": 5,
+  "_src": "global",
+  "_page": 4,
+  "_aS": 1,
+  "_line": "4. Congenital Rubella."
+ },
  "yesoz2": null,
  "2a5rxa": {
   "l": 5,
@@ -2567,7 +2848,18 @@
   "_aS": 0,
   "_line": "Congenital CMV cannot be diagnosed if the infant is tested more than 2-3"
  },
- "88zbo4": null,
+ "88zbo4": {
+  "l": 5,
+  "p": 20,
+  "x": 35.46,
+  "y": 46.7,
+  "w": 29.61,
+  "h": 5.4,
+  "_src": "global",
+  "_page": 20,
+  "_aS": 1,
+  "_line": "- (umbilical granuloma)"
+ },
  "vwayt4": {
   "l": 5,
   "p": 24,
@@ -2667,7 +2959,18 @@
   "_line": "1. Seizures: Toxoplasmosis, CMV, Herpes simplex."
  },
  "v04mni": null,
- "w8uo0v": null,
+ "w8uo0v": {
+  "l": 5,
+  "p": 11,
+  "x": 2.02,
+  "y": 69.9,
+  "w": 88.53,
+  "h": 7.13,
+  "_src": "global",
+  "_page": 11,
+  "_aS": 0.75,
+  "_line": "According to the onset of manifestations neonatal septicemia is classified into:"
+ },
  "1qof71b": {
   "l": 5,
   "p": 7,
@@ -2694,7 +2997,18 @@
   "_aS": 0,
   "_line": "At least 85% of infants with oesophageal atresia have trachea- esophageal fistul"
  },
- "hsyt0a": null,
+ "hsyt0a": {
+  "l": 5,
+  "p": 16,
+  "x": 3.75,
+  "y": 50.3,
+  "w": 64.92,
+  "h": 6.87,
+  "_src": "global",
+  "_page": 16,
+  "_aS": 1,
+  "_line": "3. Blood cultures: (positive in 50% of cases) and urine culture"
+ },
  "1wp13fw": {
   "l": 5,
   "p": 10,
@@ -2707,7 +3021,18 @@
   "_aS": 0,
   "_line": "Intrapartum maternal Infection Purulent / foul smelling amniotic fluid"
  },
- "1cen1xp": null,
+ "1cen1xp": {
+  "l": 5,
+  "p": 20,
+  "x": 4.35,
+  "y": 22.97,
+  "w": 31.19,
+  "h": 6.87,
+  "_src": "global",
+  "_page": 20,
+  "_aS": 1,
+  "_line": "Umbilical sepsis (Omphalitis)"
+ },
  "17jautb": null,
  "1ivgdll": {
   "l": 5,
@@ -2866,7 +3191,18 @@
   "_aS": 0,
   "_line": "2. Others"
  },
- "98jngi": null,
+ "98jngi": {
+  "l": 5,
+  "p": 4,
+  "x": 3.97,
+  "y": 58.7,
+  "w": 17.99,
+  "h": 4.47,
+  "_src": "global",
+  "_page": 4,
+  "_aS": 1,
+  "_line": "2. Others"
+ },
  "qb806w": {
   "l": 5,
   "p": 8,
@@ -2891,9 +3227,34 @@
   "_aS": 0,
   "_line": "o Chlamydia trachomatis eye infection usually presents with a watery to"
  },
- "7ewk11": null,
- "u3lhuu": null,
- "qnd8zx": null,
+ "7ewk11": {
+  "l": 5,
+  "p": 2,
+  "x": 2.78,
+  "y": 27.12,
+  "w": 43.07,
+  "h": 6.76,
+  "_src": "global",
+  "_page": 2,
+  "_aS": 0.67,
+  "_line": "2.List causes of congenital infections"
+ },
+ "u3lhuu": {
+  "l": 1,
+  "p": 3,
+  "x": 6,
+  "y": 23,
+  "w": 88,
+  "h": 7
+ },
+ "qnd8zx": {
+  "l": 1,
+  "p": 3,
+  "x": 6,
+  "y": 31,
+  "w": 60,
+  "h": 6
+ },
  "5u820j": {
   "l": 1,
   "p": 7,
@@ -3042,7 +3403,18 @@
   "_aS": 0,
   "_line": "Umbilical sepsis (Omphalitis)"
  },
- "18fphv8": null,
+ "18fphv8": {
+  "l": 5,
+  "p": 4,
+  "x": 3.75,
+  "y": 86.3,
+  "w": 35.16,
+  "h": 5,
+  "_src": "global",
+  "_page": 4,
+  "_aS": 1,
+  "_line": "5S. Cytomegalovirus."
+ },
  "w0ssu4": {
   "l": 5,
   "p": 4,

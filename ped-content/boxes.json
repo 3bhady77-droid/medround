@@ -1920,7 +1920,6 @@
   "_aS": 0,
   "_line": "3- Jaundice appearing after the 3rd day and within the first week"
  },
- "h4lhcu": null,
  "vrbssz": {
   "l": 3,
   "p": 4,
@@ -2820,15 +2819,16 @@
   "_line": "Central cyanosis"
  },
  "14h4zzd": {
-  "l": 4,
-  "p": 25,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
-  "_page": 25
+  "l": 1,
+  "p": 21,
+  "x": 6.42,
+  "y": 36.8,
+  "w": 27.96,
+  "h": 7.86,
+  "_src": "ans",
+  "_page": 21,
+  "_aS": 0.5,
+  "_line": "• Acrocyanosis: bluish"
  },
  "1ypbx6o": {
   "l": 1,
@@ -3034,7 +3034,6 @@
   "_aS": 0.6,
   "_line": "pass meconium within 48 hours of birth."
  },
- "1wih20k": null,
  "11516eh": {
   "l": 1,
   "p": 22,
@@ -3647,14 +3646,15 @@
  },
  "17jautb": {
   "l": 5,
-  "p": 16,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
-  "_page": 16
+  "p": 4,
+  "x": 6.15,
+  "y": 33.23,
+  "w": 85.53,
+  "h": 5.27,
+  "_src": "ans",
+  "_page": 4,
+  "_aS": 0.5,
+  "_line": "b. Superficial infections e.g. conjunctivitis, oral monilias"
  },
  "1ivgdll": {
   "l": 5,

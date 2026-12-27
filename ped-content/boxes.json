@@ -311,7 +311,18 @@
   "_aS": 1,
   "_line": "central cyanosis always means a problem."
  },
- "fnrbuj": null,
+ "fnrbuj": {
+  "l": 1,
+  "p": 46,
+  "x": 6.6,
+  "y": 43.79,
+  "w": 81.33,
+  "h": 8.86,
+  "_src": "en",
+  "_page": 46,
+  "_aS": 0.5,
+  "_line": "• If no response, positive pressure ventilation with oxygen"
+ },
  "1pt4u8e": {
   "l": 1,
   "p": 13,
@@ -432,7 +443,18 @@
   "_aS": 1,
   "_line": "neck in a neutral position. A towel neck roll under the shoulders may prevent neck flexion and "
  },
- "1hg4vp7": null,
+ "1hg4vp7": {
+  "l": 1,
+  "p": 2,
+  "x": 6.42,
+  "y": 74.38,
+  "w": 83.1,
+  "h": 8.11,
+  "_src": "en",
+  "_page": 2,
+  "_aS": 0.67,
+  "_line": "6- Classify newborn according to gestational age and birth weight."
+ },
  "k5vww0": {
   "l": 1,
   "p": 46,
@@ -481,7 +503,18 @@
   "_aS": 1,
   "_line": "3. Umbilical cord care by clamping, ligature and cutting"
  },
- "y9lte2": null,
+ "y9lte2": {
+  "l": 1,
+  "p": 7,
+  "x": 6.42,
+  "y": 60.77,
+  "w": 86.8,
+  "h": 8.86,
+  "_src": "en",
+  "_page": 7,
+  "_aS": 0.5,
+  "_line": "• Early breast feeding and body to body contact are important"
+ },
  "1j011f0": null,
  "1dqt0mh": {
   "l": 1,
@@ -652,7 +685,18 @@
   "_aS": 0.4,
   "_line": "High risk factors in newborns"
  },
- "yf49lj": null,
+ "yf49lj": {
+  "l": 2,
+  "p": 49,
+  "x": 15.07,
+  "y": 78.43,
+  "w": 69.04,
+  "h": 5.53,
+  "_src": "en",
+  "_page": 49,
+  "_aS": 0.5,
+  "_line": "6. Increased metabolism: hypoglycemia, hypoxia and metabolic acidosis"
+ },
  "nxpifs": {
   "l": 1,
   "p": 50,
@@ -813,7 +857,18 @@
  "1fqyfqo": null,
  "18w3ry7": null,
  "6n56nv": null,
- "zvd6au": null,
+ "zvd6au": {
+  "l": 2,
+  "p": 49,
+  "x": 15.07,
+  "y": 78.43,
+  "w": 69.04,
+  "h": 5.53,
+  "_src": "en",
+  "_page": 49,
+  "_aS": 0.67,
+  "_line": "6. Increased metabolism: hypoglycemia, hypoxia and metabolic acidosis"
+ },
  "60hkkt": {
   "l": 4,
   "p": 27,
@@ -1399,7 +1454,18 @@
   "_aS": 0,
   "_line": "4. Hypocalcemia and Hypomagnesaemia in 50% of cases within 72 hours of birth."
  },
- "h3kcxf": null,
+ "h3kcxf": {
+  "l": 2,
+  "p": 33,
+  "x": 6.42,
+  "y": 28.66,
+  "w": 86.28,
+  "h": 8.36,
+  "_src": "en",
+  "_page": 33,
+  "_aS": 0.67,
+  "_line": "If not associated with placental insufficiency, the post-term is similar"
+ },
  "1w0olg6": null,
  "af5gga": null,
  "14os3jh": {
@@ -1622,7 +1688,18 @@
   "_line": "3- Jaundice appearing after the 3rd day and within the first week"
  },
  "h4lhcu": null,
- "vrbssz": null,
+ "vrbssz": {
+  "l": 3,
+  "p": 4,
+  "x": 6.42,
+  "y": 39.13,
+  "w": 83.99,
+  "h": 8.86,
+  "_src": "en",
+  "_page": 4,
+  "_aS": 0.5,
+  "_line": "• Neonates appear jaundiced at serum Bilirubin 7 mg/dl."
+ },
  "8etwah": {
   "l": 3,
   "p": 15,
@@ -1988,7 +2065,18 @@
   "_aS": 0,
   "_line": "* Time of appearance of jaundice"
  },
- "x868a3": null,
+ "x868a3": {
+  "l": 3,
+  "p": 7,
+  "x": 14.17,
+  "y": 50.43,
+  "w": 65.82,
+  "h": 4.47,
+  "_src": "en",
+  "_page": 7,
+  "_aS": 0.5,
+  "_line": "c- Red cell enzyme defects neonatal sepsis. biliary passages by tumor or cyst."
+ },
  "1be3jj0": {
   "l": 3,
   "p": 33,
@@ -2075,7 +2163,18 @@
   "_aS": 0,
   "_line": "Kernicterus is yellow staining of the brain especially basal ganglia due to depo"
  },
- "u7jpfa": null,
+ "u7jpfa": {
+  "l": 3,
+  "p": 44,
+  "x": 17.54,
+  "y": 70.17,
+  "w": 63.12,
+  "h": 7.27,
+  "_src": "en",
+  "_page": 44,
+  "_aS": 0.83,
+  "_line": "2. Chronic bilirubin encephalopathy| Kernicterus : post kern icteric cerebral pa"
+ },
  "1gj5kpe": null,
  "493ofa": {
   "l": 4,

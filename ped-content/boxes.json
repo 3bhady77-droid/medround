@@ -1407,7 +1407,16 @@
   "_aS": 0,
   "_line": "= Positive response: the mouth opens or the head turns towards the side of the s"
  },
- "8xqapn": null,
+ "8xqapn": {
+  "l": 1,
+  "p": 27,
+  "x": 6.42,
+  "y": 8.02,
+  "w": 39.54,
+  "h": 8.11,
+  "_src": "eye",
+  "_page": 27
+ },
  "24dprk": {
   "l": 1,
   "p": 7,
@@ -2079,12 +2088,11 @@
  "i11onb": {
   "l": 2,
   "p": 51,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
+  "x": 12,
+  "y": 35,
+  "w": 50,
+  "h": 7,
+  "_src": "eye",
   "_page": 51
  },
  "15l58tl": {
@@ -3205,12 +3213,11 @@
  "cje7i0": {
   "l": 4,
   "p": 12,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
+  "x": 14,
+  "y": 48,
+  "w": 62,
+  "h": 7,
+  "_src": "eye",
   "_page": 12
  },
  "1w3vfxz": {
@@ -3311,14 +3318,13 @@
  },
  "trez01": {
   "l": 4,
-  "p": 12,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
-  "_page": 12
+  "p": 4,
+  "x": 5.53,
+  "y": 59.76,
+  "w": 23.35,
+  "h": 7.53,
+  "_src": "eye",
+  "_page": 4
  },
  "1mstxh7": {
   "l": 4,
@@ -3453,15 +3459,14 @@
   "_line": "Choanal atresia"
  },
  "1hnx9mp": {
-  "l": 5,
-  "p": 20,
-  "x": 0,
-  "y": 0,
-  "w": 100,
-  "h": 100,
-  "full": 1,
-  "_src": "plain",
-  "_page": 20
+  "l": 1,
+  "p": 24,
+  "x": 6.42,
+  "y": 68.08,
+  "w": 42.24,
+  "h": 21.28,
+  "_src": "eye",
+  "_page": 24
  },
  "7ht0t5": {
   "l": 5,
@@ -4187,5 +4192,25 @@
   "_page": 8,
   "_aS": 0,
   "_line": "‘ Virus detection by virus DNA PCR or viral cultures from scrapings of skin"
+ },
+ "h4lhcu": {
+  "l": 2,
+  "p": 49,
+  "x": 14.99,
+  "y": 60.83,
+  "w": 44.38,
+  "h": 5.67,
+  "_src": "eye",
+  "_page": 49
+ },
+ "1wih20k": {
+  "l": 2,
+  "p": 14,
+  "x": 6.42,
+  "y": 25.32,
+  "w": 75.41,
+  "h": 8.86,
+  "_src": "eye",
+  "_page": 14
  }
 }

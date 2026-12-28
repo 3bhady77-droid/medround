@@ -149,3 +149,45 @@
     .hep-gate { padding: 16px; }
     .k-backup-confirm { padding: 14px; }
 }
+
+/* ------------------------------------------------ mistakes, one box per exam */
+.hep-exbox {
+    margin: 0 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--card);
+    box-shadow: 0 1px 2px #171a1f0a;
+    overflow: hidden;
+}
+.hep-exsum {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 52px;
+    padding: 12px 16px;
+    cursor: pointer;
+    list-style: none;
+}
+.hep-exsum::-webkit-details-marker { display: none; }
+.hep-extitle { font-size: 16px; font-weight: 650; color: var(--ink); }
+.hep-exmeta { font-size: 14px; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hep-exbox[open] > .hep-exsum { border-bottom: 1px solid var(--line); background: #fbfaf6; }
+.hep-exbody { padding: 14px 16px 4px; }
+.hep-exbody > .hep-review { margin: 0; }
+
+@media (max-width: 720px) {
+    .hep-exbox { border-radius: 12px; margin-bottom: 12px; }
+    .hep-exsum { min-height: 58px; padding: 12px 14px; gap: 10px; }
+    .hep-extitle { font-size: 16.5px; }
+    .hep-exmeta { font-size: 14.5px; }
+    .hep-exbody { padding: 12px 12px 2px; }
+
+    /* faint greys were unreadable at phone size: darken them and keep the type up */
+    :root { --k-ink-3: #5b6270; --ink-3: #5b6270; }
+    .k-caption, .k-fact, .k-closing { color: #5b6270; }
+    .hep-where, .hep-slideline, .hep-focuspages, .hep-factline, .hep-notelabel, .hep-arlabel { color: #5b6270; }
+    .k-caption, .k-closing { font-size: 13.5px; }
+    .hep-where { font-size: 14.5px; }
+    ::placeholder { color: #6a7280; opacity: 1; }
+}

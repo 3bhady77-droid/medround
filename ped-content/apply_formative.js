@@ -41,6 +41,10 @@ for(const it of data.items){
   if(it.box){
     O[it.hash]={l:it.box.l,p:it.box.p,x:it.box.x,y:it.box.y,w:it.box.w,h:it.box.h};
     D[it.box.l+'-'+it.box.p]='slides/p'+it.box.l+'-'+it.box.p+'.webp';
+  } else if(it.slide){
+    // no stating line in the lecture: show the page plain (no ellipse) with the note under it
+    O[it.hash]={l:it.slide.l,p:it.slide.p,x:0,y:0,w:0,h:0,full:1};
+    D[it.slide.l+'-'+it.slide.p]='slides/p'+it.slide.l+'-'+it.slide.p+'.webp';
   } else { delete O[it.hash]; }
   if(it.note) item.note=it.note;
   touched++;

@@ -94,7 +94,7 @@
 
     /* runner controls sit in a bar you can reach with a thumb */
     .hep-nav { gap: 10px; margin: 16px 0 8px; }
-    .hep-nav:has(.hep-small) {
+    .hep-nav:has(button.hep-small) {
         position: sticky;
         bottom: 0;
         z-index: 20;
@@ -106,9 +106,9 @@
         border-top: 1px solid var(--line);
         box-shadow: 0 -10px 22px -18px rgba(23, 26, 31, 0.5);
     }
-    .hep-nav:has(.hep-small) .hep-small,
-    .hep-nav:has(.hep-small) .hep-btn,
-    .hep-nav:has(.hep-small) .file-button {
+    .hep-nav:has(button.hep-small) .hep-small,
+    .hep-nav:has(button.hep-small) .hep-btn,
+    .hep-nav:has(button.hep-small) .file-button {
         flex: 1 1 auto;
         min-width: 0;
         min-height: 48px;

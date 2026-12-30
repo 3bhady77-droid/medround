@@ -191,3 +191,7 @@
     .hep-where { font-size: 14.5px; }
     ::placeholder { color: #6a7280; opacity: 1; }
 }
+
+.hep-slidebox ellipse.amber{fill:#8a5a1214;stroke:#8a5a12;stroke-width:2.2;stroke-dasharray:5 3}
+.hep-noslide{margin:12px 0 2px;padding:12px 14px;border:1px dashed var(--line-strong);border-radius:10px;background:#fff;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.hep-noslide b{color:var(--ink)}

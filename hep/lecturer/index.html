@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أسئلة الدكتور · Hepatology</title>
+<style>
+:root{--bg:#faf6f2;--card:#fff;--ink:#2b1a1a;--muted:#7a6a63;--line:#e8ddd4;--accent:#7b1f1f;--ok:#0f7b4f;--bad:#a3231f;--amber:#b8860b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+header{padding:20px 18px 8px;max-width:900px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:14px}
+.pick{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.pick button{border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.pick button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:900px;margin:0 auto;padding:0 18px 60px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:600}
+.num{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:1px 8px;font-size:13px;margin-inline-end:8px}
+.opts{display:grid;gap:8px;margin:0 0 6px}
+.opt{display:flex;gap:10px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fffdfb;cursor:pointer;text-align:start;font:inherit;color:inherit}
+.opt .lt{font-weight:700;color:var(--muted);min-width:16px}
+.opt[data-state="right"]{border-color:var(--ok);background:#eefaf3}
+.opt[data-state="wrong"]{border-color:var(--bad);background:#fdeeee}
+.opt[disabled]{cursor:default}
+.rev{display:none;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.rev.on{display:block}
+.verdict{font-weight:700;margin-bottom:8px}
+.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+.arabic{background:#fdf6e6;border:1px solid #f0e2bf;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:15px}
+.reason{margin:8px 0;font-size:15px;white-space:pre-wrap}
+.onotes{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.onotes li{border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:14px;background:#fffdfb}
+.onotes li b{color:var(--accent)}
+.slidebox{position:relative;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.slidebox img{display:block;width:100%;height:auto}
+.mark{position:absolute;border:3px solid var(--amber);border-radius:999px;box-shadow:0 0 0 2px rgba(184,134,11,.18);pointer-events:none}
+.cap{color:var(--muted);font-size:13px;margin-top:6px}
+footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>أسئلة الدكتور في المحاضرة</h1>
+  <div class="sub">كل سؤال من سلايدات المحاضرة نفسها، وإجابة الدكتور زي ما هي في مفتاح المحاضرة، والدائرة على السطر اللي بيقول الإجابة.</div>
+  <div class="pick" id="pick"></div>
+</header>
+<main id="main"></main>
+<footer>الأسئلة والإجابات من محاضرات الدكتور. الشرح لكل اختيار تحت السؤال بعد ما تجاوب.</footer>
+<script src="data.js"></script>
+<script>
+(function(){
+  var data = window.LECTURER || {decks:[]};
+  var pick = document.getElementById('pick'), main = document.getElementById('main');
+  var cur = 0;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function pad(n){return (n<10?'0':'')+n}
+  function render(){
+    pick.innerHTML = data.decks.map(function(d,i){return '<button type="button" data-i="'+i+'" aria-pressed="'+(i===cur)+'">'+esc(d.name)+' · '+d.questions.length+'</button>'}).join('');
+    var d = data.decks[cur];
+    main.innerHTML = d.questions.map(function(q,qi){
+      var opts = q.options.map(function(o,oi){
+        return '<button type="button" class="opt" data-q="'+qi+'" data-o="'+oi+'"><span class="lt">'+'ABCD'[oi]+'</span><span>'+esc(o)+'</span></button>';
+      }).join('');
+      var notes = (q.optionNotes||[]).map(function(t,oi){return '<li><b>'+'ABCD'[oi]+'</b> '+esc(t)+'</li>'}).join('');
+      return '<section class="q" data-q="'+qi+'">'+
+        '<h2><span class="num">'+(qi+1)+'</span>'+esc(q.stem)+'</h2>'+
+        '<div class="opts">'+opts+'</div>'+
+        '<div class="rev">'+
+          '<div class="verdict"></div>'+
+          (q.arabic?'<div class="arabic">'+esc(q.arabic)+'</div>':'')+
+          '<div class="reason">'+esc(q.reason)+'</div>'+
+          '<ul class="onotes">'+notes+'</ul>'+
+          '<div class="slidebox"><img loading="lazy" src="../slides/'+q.deck+'/'+pad(q.page)+'.png" alt="slide '+q.page+'">'+
+            '<span class="mark" style="left:'+q.box.x+'%;top:'+q.box.y+'%;width:'+q.box.w+'%;height:'+q.box.h+'%"></span></div>'+
+          '<div class="cap">'+esc(d.name)+' · سلايد '+q.page+' · الدائرة على السطر اللي بيقول الإجابة</div>'+
+        '</div></section>';
+    }).join('');
+  }
+  pick.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-i]'); if(!b) return; cur=+b.dataset.i; render(); window.scrollTo({top:0});
+  });
+  main.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b||b.disabled) return;
+    var qi=+b.dataset.q, oi=+b.dataset.o, q=data.decks[cur].questions[qi];
+    var sec=main.querySelector('.q[data-q="'+qi+'"]');
+    sec.querySelectorAll('.opt').forEach(function(el){
+      el.disabled=true;
+      var k=+el.dataset.o;
+      if(k===q.key) el.dataset.state='right';
+      else if(k===oi) el.dataset.state='wrong';
+    });
+    var v=sec.querySelector('.verdict');
+    v.className='verdict '+(oi===q.key?'ok':'no');
+    v.textContent = oi===q.key ? 'صح · '+q.keyLetter : 'الإجابة الصح '+q.keyLetter+' · '+q.keyAnswer;
+    sec.querySelector('.rev').classList.add('on');
+  });
+  render();
+})();
+</script>
+</body>
+</html>

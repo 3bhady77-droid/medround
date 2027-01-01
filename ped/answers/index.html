@@ -82,7 +82,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);f
   }
   main.innerHTML = data.questions.map(function(q,qi){
     var opts = q.options.map(function(o,oi){
-      return '<button type="button" class="opt" data-q="'+qi+'" data-o="'+oi+'"><span class="lt">'+'ABCD'[oi]+'</span><span dir="ltr" style="text-align:left">'+esc(o)+'</span></button>';
+      return '<button type="button" class="opt" data-q="'+qi+'" data-o="'+oi+'"><span class="lt">'+'ABCD'[oi]+'</span><span dir="ltr" style="text-align:left;flex:1">'+esc(o)+'</span></button>';
     }).join('');
     var notes = (q.optionNotes||[]).map(function(t,oi){
       return '<li data-k="'+(oi===q.key?'1':'0')+'"><b>'+'ABCD'[oi]+'</b> '+ar(t)+'</li>';

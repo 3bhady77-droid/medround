@@ -49,6 +49,7 @@ main{max-width:900px;margin:0 auto;padding:0 18px 60px}
 .enline{font-size:14px;color:#33465a}
 .cap.warn{color:var(--amber)}
 footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);font-size:13px}
+.cardnote{padding:12px 14px;display:flex;align-items:center}
 </style>
 </head>
 <body>
@@ -72,9 +73,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);f
   function ar(s){return esc(s).replace(/[A-Za-z][A-Za-z0-9\/\-\.]*(?: [A-Za-z][A-Za-z0-9\/\-\.]*)*/g,function(m){return '<bdi>'+m+'</bdi>'})}
   function slideHTML(q){
     if(q.mark==='card'){
-      return '<div class="card"><b>'+esc(q.cardAr||'المراجعة على LMS مابتوريش سلايد')+'</b>'+
-             '<div class="en">The lecture does not cover this question.</div>'+
-             (q.reasonCard?'<div class="cap">'+esc(q.reasonCard)+'</div>':'')+'</div>';
+      return '<div class="card cardnote"><b>'+esc(q.cardAr||'المراجعة على LMS مابتوريش سلايد')+'</b></div>';
     }
     var box = q.box||{x:0,y:0,w:0,h:0};
     return '<div class="slidebox"><img loading="lazy" src="../slides/p'+q.l+'-'+q.page+'.webp" alt="slide '+q.page+'">'+
@@ -87,7 +86,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);f
     var notes = (q.optionNotes||[]).map(function(t,oi){
       return '<li data-k="'+(oi===q.key?'1':'0')+'"><b>'+'ABCD'[oi]+'</b> '+ar(t)+'</li>';
     }).join('');
-    var cap = q.mark==='card' ? 'المراجعة على LMS مابتوريش سلايد'
+    var cap = q.mark==='card' ? ''
             : (q.mark==='amber' ? 'المحاضرة بتلمس الموضوع بس · سلايد '+q.page
                                 : 'سلايد '+q.page+' · الدائرة على السطر اللي بيقول الإجابة');
     return '<section class="q" data-q="'+qi+'">'+

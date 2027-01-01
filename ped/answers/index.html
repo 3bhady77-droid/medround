@@ -45,6 +45,8 @@ main{max-width:900px;margin:0 auto;padding:0 18px 60px}
 .card b{display:block;font-size:15px;margin-bottom:4px}
 .card .en{color:var(--muted);font-size:13px}
 .cap{color:var(--muted);font-size:13px;margin-top:6px}
+.srclabel{color:var(--muted);font-size:13px;margin:10px 0 2px}
+.enline{font-size:14px;color:#33465a}
 .cap.warn{color:var(--amber)}
 footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);font-size:13px}
 </style>
@@ -95,7 +97,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);f
       '<div class="rev">'+
         '<div class="verdict"></div>'+
         (q.arabic?'<div class="arabic">'+ar(q.arabic)+'</div>':'')+
-        '<div class="reason">'+ar(q.reason)+'</div>'+
+        (function(){var parts=String(q.reason||'').split('\n\nمن الموضوع / from the topic\n');var ar1=parts[0]||'';var en=parts[1]||'';return '<div class="reason">'+ar(ar1)+(en?'<div class="srclabel">من الموضوع / from the topic</div><div class="enline" dir="ltr" style="text-align:left">'+esc(en)+'</div>':'')+'</div>'})()+
         '<ul class="onotes">'+notes+'</ul>'+
         slideHTML(q)+
         '<div class="cap'+(q.mark==='amber'?' warn':'')+'">'+esc(cap)+'</div>'+

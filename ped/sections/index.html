@@ -12,6 +12,7 @@
     <body>
         <div id="root"></div>
         <noscript>This page needs JavaScript. Turn it on and reload.</noscript>
+        <script>window.addEventListener("error",function(e){document.title="ERR: "+e.message});window.addEventListener("unhandledrejection",function(e){document.title="REJ: "+(e.reason&&e.reason.message)});</script>
         <script type="module" src="./app.js?v=1"></script>
     </body>
 </html>

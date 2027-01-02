@@ -9,7 +9,7 @@
         <link rel="stylesheet" href="../assets/shell.css" />
         <style>
             #splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
-                background: #f7f6f2; pointer-events: none; animation: splash-out .45s ease .85s forwards; }
+                background: #f7f6f2; pointer-events: none; animation: splash-out .4s ease 3s forwards; }
             #splash .word { font: 600 30px/1.1 Georgia, "Times New Roman", serif; color: #1b2a41;
                 letter-spacing: .02em; animation: splash-in .45s cubic-bezier(.2,.7,.3,1) both; }
             #splash .line { margin: 16px auto 0; width: 128px; height: 2px; background: #e3dfd3;
@@ -49,9 +49,25 @@
         </div>
         <div id="root"></div>
         <noscript>This page needs JavaScript. Turn it on and reload.</noscript>
-        <script type="module" src="./app.js?v=145"></script>
+        <script type="module" src="./app.js?v=146"></script>
             <script>
-            setTimeout(function () { var s = document.getElementById("splash"); if (s) s.remove(); }, 1500);
+            (function () {
+                var t0 = Date.now();
+                function done(s) {
+                    if (!s || !s.parentNode) return;
+                    s.style.transition = "opacity .35s ease";
+                    s.style.opacity = "0";
+                    setTimeout(function () { if (s.parentNode) s.remove(); }, 380);
+                }
+                function tick() {
+                    var s = document.getElementById("splash");
+                    if (!s) return;
+                    var r = document.getElementById("root");
+                    if ((r && r.childElementCount > 0) || Date.now() - t0 > 4000) { done(s); return; }
+                    setTimeout(tick, 100);
+                }
+                setTimeout(tick, 120);
+            })();
         </script>
 </body>
 </html>

@@ -7,11 +7,35 @@
         <meta name="theme-color" content="#f7f6f2" />
         <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="../assets/shell.css" />
+        <style>
+            #splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+                background: #f7f6f2; pointer-events: none; animation: splash-out .5s ease .7s forwards; }
+            #splash .word { font: 600 26px/1.1 Georgia, "Times New Roman", serif; color: #1b2a41; letter-spacing: .01em; }
+            #splash .line { margin-top: 14px; width: 112px; height: 2px; background: #e3dfd3; overflow: hidden; border-radius: 2px; }
+            #splash .line i { display: block; height: 100%; width: 42%; background: #1b2a41; border-radius: 2px;
+                animation: splash-slide 1s ease-in-out infinite; }
+            @keyframes splash-out { to { opacity: 0; visibility: hidden; } }
+            @keyframes splash-slide { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+            @media (prefers-reduced-motion: reduce) {
+                #splash { animation-duration: .01s; animation-delay: .05s; }
+                #splash .line i { animation: none; width: 100%; }
+            }
+        </style>
         <link rel="stylesheet" href="./app.css?v=68" />
     </head>
     <body>
+        <div id="splash" aria-hidden="true">
+            <div style="display:grid;justify-items:center">
+                <div class="word">MedRound</div>
+                <div class="line"><i></i></div>
+            </div>
+        </div>
+        <noscript><style>#splash { display: none !important; }</style></noscript>
         <div id="root"></div>
         <noscript>This page needs JavaScript. Turn it on and reload.</noscript>
-        <script type="module" src="./app.js?v=81"></script>
-    </body>
+        <script type="module" src="./app.js?v=82"></script>
+            <script>
+            setTimeout(function () { var s = document.getElementById("splash"); if (s) s.remove(); }, 1500);
+        </script>
+</body>
 </html>

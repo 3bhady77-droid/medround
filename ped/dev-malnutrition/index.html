@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فورمة أطفال ٢ · ٢٧ نوفمبر ٢٠٢٦</title>
+<style>
+:root{--bg:#f5f8fb;--card:#fff;--ink:#152233;--muted:#5f7183;--line:#dbe4ec;--accent:#1f4f7a;--ok:#0f7b4f;--bad:#a3231f;--amber:#b8860b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+header{padding:20px 18px 8px;max-width:900px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:14px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:10px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:14px;height:14px;border-radius:999px;border:2px solid var(--amber);display:inline-block}
+.dot.dash{border-style:dashed;background:rgba(184,134,11,.12)}
+.dot.card{border-radius:4px;border-color:var(--accent);background:#eef4fa}
+main{max-width:900px;margin:0 auto;padding:0 18px 60px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 4px;font-weight:600}
+.meta{color:var(--muted);font-size:12px;margin:0 0 10px}
+.num{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:1px 8px;font-size:13px;margin-inline-end:8px}
+.opts{display:grid;gap:8px;margin:0 0 6px}
+.opt{display:flex;gap:10px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fcfdfe;cursor:pointer;text-align:start;font:inherit;color:inherit}
+.opt .lt{font-weight:700;color:var(--muted);min-width:16px}
+.opt[data-state="right"]{border-color:var(--ok);background:#eefaf3}
+.opt[data-state="wrong"]{border-color:var(--bad);background:#fdeeee}
+.opt[disabled]{cursor:default}
+.rev{display:none;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.rev.on{display:block}
+.verdict{font-weight:700;margin-bottom:8px}
+.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+.arabic{background:#eef4fa;border:1px solid #cfe0ef;border-radius:10px;padding:8px 12px;margin:8px 0;font-size:15px}
+.reason{margin:8px 0;font-size:15px;white-space:pre-wrap}
+.onotes{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.onotes li{border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:14px;background:#fcfdfe}
+.onotes li b{color:var(--accent)}
+.onotes li[data-k="1"]{border-color:#bfe3ce;background:#f2fbf6}
+.slidebox{position:relative;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.slidebox img{display:block;width:100%;height:auto}
+.mark{position:absolute;border:3px solid var(--amber);border-radius:999px;box-shadow:0 0 0 2px rgba(184,134,11,.18);pointer-events:none}
+.mark.amber{border-style:dashed;background:rgba(184,134,11,.10)}
+.card{position:relative;margin-top:12px;border:1px dashed var(--accent);border-radius:12px;padding:14px 16px;background:#f4f8fc}
+.card b{display:block;font-size:15px;margin-bottom:4px}
+.card .en{color:var(--muted);font-size:13px}
+.cap{color:var(--muted);font-size:13px;margin-top:6px}
+.srclabel{color:var(--muted);font-size:13px;margin:10px 0 2px}
+.enline{font-size:14px;color:#33465a}
+.cap.warn{color:var(--amber)}
+footer{max-width:900px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);font-size:13px}
+.cardnote{padding:12px 14px;display:flex;align-items:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>سوء التغذية والكساح · Malnutrition and rickets</h1>
+  <div class="sub">١٣٧ سؤال من بنك DUJA على محاضرة سوء التغذية والكساح.</div>
+  <div class="legend">
+    <span><i class="dot"></i> الدائرة على السطر اللي بيقول الإجابة</span>
+    <span><i class="dot dash"></i> المحاضرة بتلمس الموضوع بس</span>
+    <span><i class="dot card"></i> المحاضرة مش بتغطي السؤال</span>
+  </div>
+</header>
+<main id="main"></main>
+<footer>الأسئلة من بنك DUJA (أسبوع ٣). الشرح لكل اختيار تحت السؤال بعد ما تجاوب.</footer>
+<script src="data.js?v=1"></script>
+<script>
+(function(){
+  var data = window.PEDS6 || {questions:[]};
+  var main = document.getElementById('main');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function ar(s){return esc(s).replace(/[A-Za-z][A-Za-z0-9\/\-\.]*(?: [A-Za-z][A-Za-z0-9\/\-\.]*)*/g,function(m){return '<bdi>'+m+'</bdi>'})}
+  function slideHTML(q){
+    if(q.mark==='card'){
+      return '<div class="card cardnote"><b>'+esc(q.cardAr||'المراجعة على LMS مابتوريش سلايد')+'</b></div>';
+    }
+    var box = q.box||{x:0,y:0,w:0,h:0};
+    return '<div class="slidebox"><img loading="lazy" src="../slides/p'+q.l+'-'+q.page+'.webp" alt="slide '+q.page+'">'+
+      '<span class="mark'+(q.mark==='amber'?' amber':'')+'" style="left:'+box.x+'%;top:'+box.y+'%;width:'+box.w+'%;height:'+box.h+'%"></span></div>';
+  }
+  main.innerHTML = data.questions.map(function(q,qi){
+    var opts = q.options.map(function(o,oi){
+      return '<button type="button" class="opt" data-q="'+qi+'" data-o="'+oi+'"><span class="lt">'+'ABCDE'[oi]+'</span><span dir="ltr" style="text-align:left;flex:1">'+esc(o)+'</span></button>';
+    }).join('');
+    var notes = (q.optionNotes||[]).map(function(t,oi){
+      return '<li data-k="'+(oi===q.key?'1':'0')+'"><b>'+'ABCDE'[oi]+'</b> '+ar(t)+'</li>';
+    }).join('');
+    var cap = q.mark==='card' ? ''
+            : (q.mark==='amber' ? 'المحاضرة بتلمس الموضوع بس · سلايد '+q.page
+                                : 'سلايد '+q.page+' · الدائرة على السطر اللي بيقول الإجابة');
+    return '<section class="q" data-q="'+qi+'">'+
+      '<h2 dir="ltr" style="text-align:left"><span class="num">'+(qi+1)+'</span>'+esc(q.stem)+'</h2>'+
+      '<p class="meta" dir="ltr" style="text-align:left">'+esc(q.lecture)+(q.ref?' · '+esc(q.ref):'')+(q.source?' · '+esc(q.source):'')+'</p>'+
+      '<div class="opts">'+opts+'</div>'+
+      '<div class="rev">'+
+        '<div class="verdict"></div>'+
+        (q.arabic?'<div class="arabic">'+ar(q.arabic)+'</div>':'')+
+        (function(){var parts=String(q.reason||'').split('\n\nمن الموضوع / from the topic\n');var ar1=parts[0]||'';var en=parts[1]||'';return '<div class="reason">'+ar(ar1)+(en?'<div class="srclabel">من الموضوع / from the topic</div><div class="enline" dir="ltr" style="text-align:left">'+esc(en)+'</div>':'')+'</div>'})()+
+        '<ul class="onotes">'+notes+'</ul>'+
+        slideHTML(q)+
+        '<div class="cap'+(q.mark==='amber'?' warn':'')+'">'+esc(cap)+'</div>'+
+      '</div></section>';
+  }).join('');
+  main.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b||b.disabled) return;
+    var qi=+b.dataset.q, oi=+b.dataset.o, q=data.questions[qi];
+    var sec=main.querySelector('.q[data-q="'+qi+'"]');
+    sec.querySelectorAll('.opt').forEach(function(el){
+      el.disabled=true;
+      var k=+el.dataset.o;
+      if(k===q.key) el.dataset.state='right';
+      else if(k===oi) el.dataset.state='wrong';
+    });
+    var v=sec.querySelector('.verdict');
+    v.className='verdict '+(oi===q.key?'ok':'no');
+    v.textContent = oi===q.key ? 'صح · '+q.keyLetter : 'الإجابة الصح '+q.keyLetter+' · '+q.keyAnswer;
+    sec.querySelector('.rev').classList.add('on');
+  });
+})();
+</script>
+</body>
+</html>
